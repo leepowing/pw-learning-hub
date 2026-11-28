@@ -4,11 +4,12 @@ import Link from "next/link";
 import katex from "katex";
 import type {Lesson} from "./lessonData";
 import TrigonometryDiagram from "./TrigonometryDiagram";
+import SineCosineCombinedGraph from "./SineCosineCombinedGraph";
 const math=(s:string)=>({__html:katex.renderToString(s,{throwOnError:false,displayMode:true,strict:"ignore"})});
 export default function S4TrigonometryLesson({lesson}:{lesson:Lesson}){
  const [shown,setShown]=useState<number[]>([]);
  return <main className="lesson"><Link href="/maths/s4/chapter-6" className="back">&larr; Back to Chapter 6</Link><p className="tag">S4 MATHEMATICS · SECTION {lesson.number}</p><h1>{lesson.title}</h1><p className="intro">{lesson.description}</p>
- {lesson.topics.map((t,i)=><section key={t.name} className="tile"><div className="heading"><span className="number">{i+1}</span><div><p className="tag">LEARNING CARD</p><h2>{t.name}</h2></div></div><p>{t.info}</p><div className="math" dangerouslySetInnerHTML={math(t.formula)}/><TrigonometryDiagram kind={t.diagram}/><div className="worked"><p className="tag">WORKED EXAMPLE</p><h3>{t.q}</h3>{t.steps.map((s,j)=><div key={j} className="step"><b>Step {j+1}</b><div className="math" dangerouslySetInnerHTML={math(s)}/></div>)}<p><b>Reason:</b> {t.reason}</p></div></section>)}
+ {lesson.topics.map((t,i)=><section key={t.name} className="tile"><div className="heading"><span className="number">{i+1}</span><div><p className="tag">LEARNING CARD</p><h2>{t.name}</h2></div></div><p>{t.info}</p><div className="math" dangerouslySetInnerHTML={math(t.formula)}/>{lesson.number === "6.4" && t.name === "Sine and cosine graphs" ? <SineCosineCombinedGraph /> : <TrigonometryDiagram kind={t.diagram}/> }<div className="worked"><p className="tag">WORKED EXAMPLE</p><h3>{t.q}</h3>{t.steps.map((s,j)=><div key={j} className="step"><b>Step {j+1}</b><div className="math" dangerouslySetInnerHTML={math(s)}/></div>)}<p><b>Reason:</b> {t.reason}</p></div></section>)}
  <section className="tile warning"><h2>Common mistakes</h2><p>{lesson.mistake}</p><p><b>Correction:</b> {lesson.correction}</p></section>
  <section className="tile"><h2>Short practice</h2>{lesson.practice.map((p,i)=><div className="practice" key={i}><p>{i+1}. {p.q}</p><button type="button" onClick={()=>setShown(old=>old.includes(i)?old.filter(x=>x!==i):[...old,i])}>{shown.includes(i)?"Hide answer":"Check answer"}</button>{shown.includes(i)&&<p className="solution">{p.a}</p>}</div>)}</section>
  <section className="tile"><h2>Section Summary</h2><ul>{lesson.summary.map((s,i)=><li key={i}>{s}</li>)}</ul></section><Link href="/maths/s4/chapter-6" className="back">&larr; Back to Chapter 6</Link>
