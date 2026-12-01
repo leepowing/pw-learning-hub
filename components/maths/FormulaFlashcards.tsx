@@ -3,6 +3,7 @@ import { s3FormulaFaces } from "../../data/maths/flashcards/s3Formula";
 import S4Chapter2FormulaDiagram from "./S4Chapter2FormulaDiagram";
 import S4Chapter3FormulaDiagram from "./S4Chapter3FormulaDiagram";
 import S4Chapter4FormulaDiagram from "./S4Chapter4FormulaDiagram";
+import S4Chapter6FormulaDiagram from "./S4Chapter6FormulaDiagram";
 import summaryFaces from "./s2SummaryFaces.json";
 import "./s2SummaryFaces.css";
 import S1FormulaDiagram from "./S1FormulaDiagram";
@@ -224,7 +225,7 @@ export default function FormulaFlashcards({
   const summary = s3FormulaFaces[currentCard.id] ?? summaryFaces[currentCard.id as keyof typeof summaryFaces];
   const summaryClass = "s2-summary-face s2-summary-" + currentCard.chapter;
   const useContentSizedFaces = Boolean(summary) || (currentCard.level === "s1" && (currentCard.chapter === 9 || currentCard.chapter === 10)) || currentCard.level === "s2" && (currentCard.chapter === 6 || currentCard.chapter === 7 || currentCard.chapter === 8 || currentCard.chapter === 9 || currentCard.chapter === 10 || currentCard.chapter === 11 || currentCard.chapter === 12 || currentCard.chapter === 13);
-  const hasFrontVisual = Boolean(currentCard.id.startsWith("s4-c4-") || currentCard.id.startsWith("s4-c3-") || currentCard.id.startsWith("s4-c2-") || currentCard.id.startsWith("s1-formula-8-") || currentCard.id.startsWith("s1-formula-9-") || currentCard.s2Chapter12Diagram || currentCard.frontDiagram || currentCard.chapter10Diagram || currentCard.chapter12Diagram || currentCard.s2Chapter6Diagram || currentCard.s2Chapter7Diagram || currentCard.s2Chapter8Diagram || currentCard.s2Chapter9Diagram || currentCard.s2Chapter10Diagram || currentCard.s2Chapter11Diagram);
+  const hasFrontVisual = Boolean(currentCard.id.startsWith("s4-c6-") || currentCard.id.startsWith("s4-c4-") || currentCard.id.startsWith("s4-c3-") || currentCard.id.startsWith("s4-c2-") || currentCard.id.startsWith("s1-formula-8-") || currentCard.id.startsWith("s1-formula-9-") || currentCard.s2Chapter12Diagram || currentCard.frontDiagram || currentCard.chapter10Diagram || currentCard.chapter12Diagram || currentCard.s2Chapter6Diagram || currentCard.s2Chapter7Diagram || currentCard.s2Chapter8Diagram || currentCard.s2Chapter9Diagram || currentCard.s2Chapter10Diagram || currentCard.s2Chapter11Diagram);
   const cardOffset = exitDirection === "left" ? -900 : exitDirection === "right" ? 900 : dragOffset;
 
   return (
@@ -289,6 +290,7 @@ export default function FormulaFlashcards({
             {currentCard.id.startsWith("s4-c2-") && <S4Chapter2FormulaDiagram id={currentCard.id} />}
             {currentCard.id.startsWith("s4-c3-") && <S4Chapter3FormulaDiagram id={currentCard.id} />}
             {currentCard.id.startsWith("s4-c4-") && <S4Chapter4FormulaDiagram id={currentCard.id} />}
+            {currentCard.id.startsWith("s4-c6-") && <S4Chapter6FormulaDiagram id={currentCard.id} />}
             {currentCard.frontDiagram && <Chapter9FlashcardDiagram kind={currentCard.frontDiagram} />}
             {currentCard.chapter10Diagram && <Chapter10FlashcardDiagram kind={currentCard.chapter10Diagram} />}
             {currentCard.chapter12Diagram && <Chapter12FlashcardDiagram kind={currentCard.chapter12Diagram} />}
