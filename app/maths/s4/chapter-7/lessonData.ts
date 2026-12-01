@@ -30,7 +30,7 @@ export const lessons:Lesson[] = [
           "y=-2(x-3)^2+11"
         ],
         "reason": "The vertex is (3,11); a < 0, so this is a maximum.",
-        "diagram": "parabola"
+        "diagram": "quadratic-negative"
       },
       {
         "name": "Vertex and optimum value",
@@ -43,7 +43,7 @@ export const lessons:Lesson[] = [
           "\\text{vertex }(-1,5),\\quad\\min y=5"
         ],
         "reason": "Since 3 > 0, the parabola opens upwards.",
-        "diagram": "parabola"
+        "diagram": "quadratic-positive"
       }
     ],
     "mistake": "Completing the square without first factoring out the coefficient of x².",
@@ -86,7 +86,7 @@ export const lessons:Lesson[] = [
           "h_\\max=21\\text{ m}"
         ],
         "reason": "The coefficient of t² is negative and the vertex occurs within the physical time domain.",
-        "diagram": "parabola"
+        "diagram": "projectile"
       },
       {
         "name": "Maximum area with a fixed fence",
@@ -112,7 +112,7 @@ export const lessons:Lesson[] = [
           "\\Delta=(-20)^2-4(125)=-100<0"
         ],
         "reason": "No real x achieves 350; the maximum revenue is 300.",
-        "diagram": "parabola"
+        "diagram": "revenue"
       }
     ],
     "mistake": "Giving a mathematically valid negative time or length as an answer.",
@@ -233,7 +233,7 @@ export const lessons:Lesson[] = [
           "\\Delta<0\\Rightarrow\\text{two non-real complex roots}"
         ],
         "reason": "There are no real x-intercepts, but two complex solutions exist.",
-        "diagram": "parabola"
+        "diagram": "complex-no-real"
       },
       {
         "name": "Solving with the imaginary unit",
@@ -301,7 +301,7 @@ export const lessons:Lesson[] = [
           "\\Im(z)=2"
         ],
         "reason": "The imaginary part is the real coefficient of i, not 2i.",
-        "diagram": "complex"
+        "diagram": "complex-point-negative"
       },
       {
         "name": "Addition and subtraction",
@@ -313,7 +313,7 @@ export const lessons:Lesson[] = [
           "=-4+7i"
         ],
         "reason": "Subtract both parts inside the second bracket.",
-        "diagram": "complex"
+        "diagram": "none"
       },
       {
         "name": "Multiplication",
@@ -325,7 +325,7 @@ export const lessons:Lesson[] = [
           "=11+10i"
         ],
         "reason": "i² = −1 changes the real term.",
-        "diagram": "complex"
+        "diagram": "none"
       },
       {
         "name": "Division using conjugates",
@@ -338,7 +338,7 @@ export const lessons:Lesson[] = [
           "=\\frac12+\\frac52i"
         ],
         "reason": "The denominator 1−i times 1+i equals 2, a non-zero real number.",
-        "diagram": "complex"
+        "diagram": "none"
       },
       {
         "name": "Powers of the imaginary unit",
@@ -350,7 +350,7 @@ export const lessons:Lesson[] = [
           "i^{23}=i^3=-i"
         ],
         "reason": "Reduce the exponent modulo four.",
-        "diagram": "complex"
+        "diagram": "none"
       }
     ],
     "mistake": "Confusing the imaginary part of −3+4i with 4i or treating i² as +1.",
