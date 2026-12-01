@@ -1,0 +1,278 @@
+import type {MathsFlashcard} from "@/data/maths/flashcards/types";
+export const s4Chapter7LessonCards:MathsFlashcard[] = [
+  {
+    "id": "S4-CH7-LESSON-7.1-001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.1 More about Quadratic Functions",
+    "type": "rule",
+    "prompt": "Complete the square for x² − 8x + 3.",
+    "formula": "=(x-4)^2-13",
+    "explanation": "x^2-8x+3=(x^2-8x+16)-16+3; =(x-4)^2-13 — Adding and subtracting 16 leaves the expression unchanged."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.1-002",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.1 More about Quadratic Functions",
+    "type": "rule",
+    "prompt": "Convert y = −2x² + 12x − 7 to vertex form.",
+    "formula": "y=-2(x-3)^2+11",
+    "explanation": "y=-2(x^2-6x)-7; y=-2\\left((x-3)^2-9\\right)-7; y=-2(x-3)^2+11 — The vertex is (3,11); a < 0, so this is a maximum."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.1-003",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.1 More about Quadratic Functions",
+    "type": "rule",
+    "prompt": "Find the vertex and minimum value of y = 3x² + 6x + 8.",
+    "formula": "\\text{vertex }(-1,5),\\quad\\min y=5",
+    "explanation": "y=3(x^2+2x)+8; =3(x+1)^2+5; \\text{vertex }(-1,5),\\quad\\min y=5 — Since 3 > 0, the parabola opens upwards."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.1-P001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.1 More about Quadratic Functions",
+    "type": "rule",
+    "prompt": "Complete the square: x² + 10x + 7.",
+    "formula": "\\text{(x+5)²−18}",
+    "explanation": "(x+5)²−18"
+  },
+  {
+    "id": "S4-CH7-LESSON-7.1-P002",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.1 More about Quadratic Functions",
+    "type": "rule",
+    "prompt": "Find the vertex of y = −(x−2)²+9.",
+    "formula": "\\text{(2,9), maximum 9}",
+    "explanation": "(2,9), maximum 9"
+  },
+  {
+    "id": "S4-CH7-LESSON-7.2-001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.2 Practical Problems Involving Quadratic Functions",
+    "type": "rule",
+    "prompt": "A ball follows h(t) = −5t² + 20t + 1 metres. Find the maximum height and when it occurs.",
+    "formula": "h_\\max=21\\text{ m}",
+    "explanation": "t=-\\frac{20}{2(-5)}=2\\text{ s}; h(2)=-5(2)^2+20(2)+1; h_\\max=21\\text{ m} — The coefficient of t² is negative and the vertex occurs within the physical time domain."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.2-002",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.2 Practical Problems Involving Quadratic Functions",
+    "type": "rule",
+    "prompt": "A 30 m fence forms three sides of a rectangle against a wall. Find the greatest area.",
+    "formula": "\\text{Maximum area}=112.5\\text{ m}^2",
+    "explanation": "2x+y=30,\\quad y=30-2x; A=x(30-2x)=-2(x-7.5)^2+112.5; \\text{Maximum area}=112.5\\text{ m}^2 — The optimal dimensions are x = 7.5 m and y = 15 m."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.2-003",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.2 Practical Problems Involving Quadratic Functions",
+    "type": "rule",
+    "prompt": "A shop revenue is R(x)=−2x²+40x+100. Can revenue equal 350?",
+    "formula": "\\Delta=(-20)^2-4(125)=-100<0",
+    "explanation": "-2x^2+40x+100=350; x^2-20x+125=0; \\Delta=(-20)^2-4(125)=-100<0 — No real x achieves 350; the maximum revenue is 300."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.2-P001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.2 Practical Problems Involving Quadratic Functions",
+    "type": "rule",
+    "prompt": "A(t)=−t²+8t+5. Find its maximum.",
+    "formula": "\\text{21 at t=4}",
+    "explanation": "21 at t=4"
+  },
+  {
+    "id": "S4-CH7-LESSON-7.2-P002",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.2 Practical Problems Involving Quadratic Functions",
+    "type": "rule",
+    "prompt": "Find the maximum of A=x(24−2x), x>0.",
+    "formula": "\\text{72 at x=6}",
+    "explanation": "72 at x=6"
+  },
+  {
+    "id": "S4-CH7-LESSON-7.3-001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.3 Relations between Roots and Coefficients of Quadratic Equations",
+    "type": "rule",
+    "prompt": "For 3x²−12x+5=0, find the sum and product of the roots.",
+    "formula": "\\alpha\\beta=\\frac53",
+    "explanation": "\\alpha+\\beta=-\\frac{-12}{3}=4; \\alpha\\beta=\\frac53 — These relations hold for complex roots as well as real roots."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.3-002",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.3 Relations between Roots and Coefficients of Quadratic Equations",
+    "type": "rule",
+    "prompt": "For roots of 2x²−6x+1=0, find α²+β².",
+    "formula": "\\alpha^2+\\beta^2=3^2-2\\left(\\frac12\\right)=8",
+    "explanation": "\\alpha+\\beta=3,\\quad\\alpha\\beta=\\frac12; \\alpha^2+\\beta^2=3^2-2\\left(\\frac12\\right)=8 — Use the algebraic identity rather than the quadratic formula."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.3-003",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.3 Relations between Roots and Coefficients of Quadratic Equations",
+    "type": "rule",
+    "prompt": "Form the quadratic equation with roots 3 and −2.",
+    "formula": "x^2-x-6=0",
+    "explanation": "\\alpha+\\beta=1,\\quad\\alpha\\beta=-6; x^2-x-6=0 — Expand (x−3)(x+2) to verify."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.3-004",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.3 Relations between Roots and Coefficients of Quadratic Equations",
+    "type": "rule",
+    "prompt": "The sum of roots of kx²−8x+3=0 is 4. Find k and the product.",
+    "formula": "\\alpha\\beta=\\frac32",
+    "explanation": "\\frac8k=4\\implies k=2; \\alpha\\beta=\\frac32 — k must be non-zero so the equation is quadratic."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.3-P001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.3 Relations between Roots and Coefficients of Quadratic Equations",
+    "type": "rule",
+    "prompt": "Find the sum and product for x²+7x+10=0.",
+    "formula": "\\text{−7 and 10}",
+    "explanation": "−7 and 10"
+  },
+  {
+    "id": "S4-CH7-LESSON-7.4-001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.4 Solving Quadratic Equations Involving Complex Roots",
+    "type": "rule",
+    "prompt": "Determine the nature of roots of x²+4x+13=0.",
+    "formula": "\\Delta<0\\Rightarrow\\text{two non-real complex roots}",
+    "explanation": "\\Delta=4^2-4(1)(13)=-36; \\Delta<0\\Rightarrow\\text{two non-real complex roots} — There are no real x-intercepts, but two complex solutions exist."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.4-002",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.4 Solving Quadratic Equations Involving Complex Roots",
+    "type": "rule",
+    "prompt": "Solve x²+4x+13=0 and express roots in standard form.",
+    "formula": "x=-2+3i\\quad\\text{or}\\quad x=-2-3i",
+    "explanation": "x=\\frac{-4\\pm\\sqrt{16-52}}2; =\\frac{-4\\pm6i}2; x=-2+3i\\quad\\text{or}\\quad x=-2-3i — Both roots are conjugates because the polynomial has real coefficients."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.4-003",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.4 Solving Quadratic Equations Involving Complex Roots",
+    "type": "rule",
+    "prompt": "Solve x²−6x+13=0 by completing the square.",
+    "formula": "x=3\\pm2i",
+    "explanation": "(x-3)^2+4=0; (x-3)^2=-4; x=3\\pm2i — The quadratic has no real roots but it still has two complex roots."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.4-P001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.4 Solving Quadratic Equations Involving Complex Roots",
+    "type": "rule",
+    "prompt": "Solve x²+9=0.",
+    "formula": "\\text{x = ±3i}",
+    "explanation": "x = ±3i"
+  },
+  {
+    "id": "S4-CH7-LESSON-7.4-P002",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.4 Solving Quadratic Equations Involving Complex Roots",
+    "type": "rule",
+    "prompt": "Find the discriminant of 2x²+2x+5=0.",
+    "formula": "\\text{−36}",
+    "explanation": "−36"
+  },
+  {
+    "id": "S4-CH7-LESSON-7.5-001",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.5 Operations of Complex Numbers",
+    "type": "rule",
+    "prompt": "Identify the real and imaginary parts of −5+2i.",
+    "formula": "\\Im(z)=2",
+    "explanation": "\\Re(z)=-5; \\Im(z)=2 — The imaginary part is the real coefficient of i, not 2i."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.5-002",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.5 Operations of Complex Numbers",
+    "type": "rule",
+    "prompt": "Calculate (3+5i)−(7−2i).",
+    "formula": "=-4+7i",
+    "explanation": "3+5i-7+2i; =-4+7i — Subtract both parts inside the second bracket."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.5-003",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.5 Operations of Complex Numbers",
+    "type": "rule",
+    "prompt": "Calculate (2+3i)(4−i).",
+    "formula": "=11+10i",
+    "explanation": "=8-2i+12i-3i^2; =11+10i — i² = −1 changes the real term."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.5-004",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.5 Operations of Complex Numbers",
+    "type": "rule",
+    "prompt": "Simplify (3+2i)/(1−i).",
+    "formula": "=\\frac12+\\frac52i",
+    "explanation": "\\frac{3+2i}{1-i}\\cdot\\frac{1+i}{1+i}; =\\frac{1+5i}{2}; =\\frac12+\\frac52i — The denominator 1−i times 1+i equals 2, a non-zero real number."
+  },
+  {
+    "id": "S4-CH7-LESSON-7.5-005",
+    "level": "s4",
+    "chapter": 7,
+    "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
+    "section": "7.5 Operations of Complex Numbers",
+    "type": "rule",
+    "prompt": "Simplify i²³.",
+    "formula": "i^{23}=i^3=-i",
+    "explanation": "23=4(5)+3; i^{23}=i^3=-i — Reduce the exponent modulo four."
+  }
+];
