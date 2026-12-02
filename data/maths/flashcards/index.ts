@@ -4,6 +4,7 @@ import { s4Chapter4FormulaCards } from "./s4chapter4Formulas";
 import { s4Chapter5FormulaCards } from "./s4chapter5Formulas";
 import { s4Chapter6FormulaCards } from "./s4chapter6Formulas";
 import { s4Chapter7FormulaCards } from "./s4chapter7Formulas";
+import { s4Chapter8FormulaCards } from "./s4chapter8Formulas";
 import { s4Chapter1FormulaCards } from "./s4chapter1Formulas";
 import { s3FormulaCards } from "./s3Formula";
 import { s1FormulaCards, newS1ReviewCards } from "./s1Formula";
@@ -59,7 +60,7 @@ export const mathsFlashcardsByLevel: Record<
   s1: s1Flashcards,
   s2: s2Flashcards,
   s3: [...s3Chapter13Flashcards, ...s3Chapter12Flashcards, ...s3Chapter11Flashcards, ...s3Chapter10Flashcards, ...s3Chapter9Flashcards, ...s3Chapter8Flashcards, ...s3Chapter7Flashcards, ...s3Chapter6Flashcards, ...s3Chapter5Flashcards, ...s3Chapter4Flashcards, ...s3Chapter1Flashcards, ...s3Chapter2Flashcards, ...s3Chapter3Flashcards],
-  s4: [...s4Chapter1FormulaCards, ...s4Chapter2FormulaCards, ...s4Chapter3FormulaCards, ...s4Chapter4FormulaCards, ...s4Chapter5FormulaCards, ...s4Chapter6FormulaCards, ...s4Chapter7FormulaCards], // Nine parent-approved formula-only cards.
+  s4: [...s4Chapter1FormulaCards, ...s4Chapter2FormulaCards, ...s4Chapter3FormulaCards, ...s4Chapter4FormulaCards, ...s4Chapter5FormulaCards, ...s4Chapter6FormulaCards, ...s4Chapter7FormulaCards, ...s4Chapter8FormulaCards], // Nine parent-approved formula-only cards.
   s5: [],
   s6: [],
 };
