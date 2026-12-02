@@ -301,7 +301,7 @@ export default function FormulaFlashcards({
             {currentCard.s2Chapter8Diagram && <S2Chapter8FlashcardDiagram kind={currentCard.s2Chapter8Diagram} />}
             {currentCard.s2Chapter7Diagram && <S2Chapter7FlashcardDiagram kind={currentCard.s2Chapter7Diagram} />}
             {summary ? <div className={summaryClass} dangerouslySetInnerHTML={{ __html: summary.front }} /> : <h2 style={{ margin: hasFrontVisual ? "4px 0 10px" : undefined, fontSize: hasFrontVisual ? 28 : 34, lineHeight: 1.3 }}>{currentCard.prompt}</h2>}
-            {(currentCard.id.startsWith("s1-formula-") || (currentCard.level === "s2" && currentCard.chapter <= 4)) && currentCard.questionFormula && <MathFormula formula={currentCard.questionFormula} />}
+            {currentCard.questionFormula && <MathFormula formula={currentCard.questionFormula} />}
             <p style={{ color: "#6b7280" }}>Click the card to reveal the answer.</p>
           </article>
 
