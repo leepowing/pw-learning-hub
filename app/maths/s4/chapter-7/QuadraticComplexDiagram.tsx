@@ -24,6 +24,52 @@ function QuadraticPlot({spec}:{spec:QuadraticSpec}){
   <text x="387" y="216" fill={INK} fontSize="12">{spec.xName||"x"}</text><text x="37" y="17" fill={INK} fontSize="12">{spec.yName||"y"}</text>
  </svg>;
 }
+
+/** Textbook-style overview. Coordinates are calculated from each quadratic,
+ * not copied from any textbook artwork. Both cases have actual x-intercepts. */
+function QuadraticShapeOverview(){
+ const shapeCases=[
+  {a:1,h:1,k:-2,title:"Case 1 · a > 0",optimum:"Minimum at the vertex",description:"Opens upwards"},
+  {a:-1,h:1,k:2,title:"Case 2 · a < 0",optimum:"Maximum at the vertex",description:"Opens downwards"},
+ ];
+ return <div style={{width:"100%",maxWidth:660,margin:"0 auto 18px"}}>
+  <p style={{fontWeight:700,color:INK,margin:"0 0 8px"}}>Quadratic functions: opening direction and vertex</p>
+  {shapeCases.map((c,idx)=>{
+   const x0=188,y0=107,sx=48,sy=27;
+   const X=(x:number)=>x0+x*sx;
+   const Y=(y:number)=>y0-y*sy;
+   const f=(x:number)=>c.a*(x-c.h)*(x-c.h)+c.k;
+   const roots=[c.h-Math.sqrt(-c.k/c.a),c.h+Math.sqrt(-c.k/c.a)];
+   const path=Array.from({length:161},(_,i)=>{const x=-2.75+i*5.5/160;return `${i===0?"M":"L"}${X(x).toFixed(2)} ${Y(f(x)).toFixed(2)}`}).join(" ");
+   const vx=X(c.h),vy=Y(c.k), interceptY=Y(f(0));
+   const clip=`shape-overview-${idx}`;
+   return <div key={c.title} style={{border:"1px solid #dbe4ec",borderRadius:12,padding:"10px 8px",marginBottom:12,background:"#f8fafc"}}>
+    <p style={{margin:"0 0 3px",fontWeight:700,color:GREEN}}>{c.title} — {c.description}; {c.optimum.toLowerCase()}</p>
+    <svg viewBox="0 0 570 250" role="img" aria-label={`${c.title}: parabola with vertex (${c.h}, ${c.k}), axis x=${c.h}, two x-intercepts and y-intercept`} style={{width:"100%",height:"auto",maxWidth:600}}>
+     <defs><clipPath id={clip}><rect x="25" y="18" width="355" height="207"/></clipPath></defs>
+     <line x1="25" x2="383" y1={y0} y2={y0} stroke={INK} strokeWidth="1.6"/>
+     <line x1={x0} x2={x0} y1="18" y2="227" stroke={INK} strokeWidth="1.6"/>
+     <g clipPath={`url(#${clip})`}><path d={path} fill="none" stroke={GREEN} strokeWidth="2.7"/><line x1={vx} x2={vx} y1="18" y2="225" stroke="#64748b" strokeDasharray="5 4"/></g>
+     <circle cx={vx} cy={vy} r="4" fill={GREEN}/>
+     {roots.map((x,j)=><circle key={j} cx={X(x)} cy={y0} r="3.5" fill="#2563eb"/>)}
+     <circle cx={x0} cy={interceptY} r="3.5" fill="#be123c"/>
+     <g fill={INK} fontSize="12">
+      <text x="388" y={y0+4}>x</text><text x={x0+6} y="16">y</text><text x={x0-15} y={y0+16}>O</text>
+      <text x="396" y="49">Axis of symmetry</text><text x="397" y="66">x = h</text>
+      <text x="396" y="99">Vertex (h, k)</text><text x="396" y="115">{c.optimum}</text>
+      <text x="396" y="149">x-intercepts</text><text x="396" y="184">y-intercept</text>
+      <text x={Math.max(45,Math.min(330,vx-25))} y={c.a>0?Math.min(218,vy+20):Math.max(31,vy-12)}>({c.h}, {c.k})</text>
+     </g>
+     <path d={`M 396 71 L ${vx+5} ${Math.max(20,Math.min(205,vy-25))}`} fill="none" stroke="#64748b" strokeWidth="1" strokeDasharray="3 4"/>
+     <path d={`M 395 153 L ${X(roots[1])+4} ${y0+3}`} fill="none" stroke="#64748b" strokeWidth="1" strokeDasharray="3 4"/>
+     <path d={`M 395 187 L ${x0+5} ${interceptY}`} fill="none" stroke="#64748b" strokeWidth="1" strokeDasharray="3 4"/>
+    </svg>
+    <p style={{margin:"3px 5px",fontSize:13,color:INK}}>Illustrative example: y = {c.a<0?"−":""}(x − 1)² {c.k<0?"−":"+"} {Math.abs(c.k)}. The labelled features agree with this equation.</p>
+   </div>
+  })}
+ </div>;
+}
+
 function CompleteSquare(){
  const s=21,ox=102,oy=35;
  return <svg role="img" aria-label="Area model: x squared, two strips each width B/2, and a missing corner square (B/2) squared" viewBox="0 0 440 240" style={{width:"100%",maxWidth:520,height:"auto"}}>
@@ -51,6 +97,7 @@ function ComplexPlane(){
 }
 export default function QuadraticComplexDiagram({kind}:{kind:string}){
  if(kind==="none")return null;
+ if(kind==="quadratic-negative")return <><QuadraticShapeOverview/><QuadraticPlot spec={{a:-2,b:12,c:-7,minX:-1,maxX:7,minY:-25,maxY:14,vertex:true,label:"Graph y = -2x squared + 12x - 7, vertex (3, 11), opening down"}}/></>;
  if(kind==="square")return <CompleteSquare/>;
  if(kind==="rectangle")return <Enclosure/>;
  if(kind==="complex-point-negative")return <ComplexPlane/>;
