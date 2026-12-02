@@ -63,6 +63,11 @@ export default function S4MathematicsPage() {
           <span className="details"><span className="label">CHAPTER 7</span><strong>More about Quadratic Functions, Quadratic Equations and Complex Numbers</strong></span>
           <span className="start">Start &rarr;</span>
         </Link>
+        <Link className="chapter" href="/maths/s4/chapter-8">
+          <span className="number">8</span>
+          <span className="details"><span className="label">CHAPTER 8</span><strong>Rational Functions</strong></span>
+          <span className="start">Start &rarr;</span>
+        </Link>
       </div>
       <p className="note">Additional chapters will be added as their lessons are developed.</p>
       <style jsx>{`
