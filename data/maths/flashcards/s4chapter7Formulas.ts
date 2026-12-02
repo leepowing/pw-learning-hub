@@ -32,9 +32,11 @@ export const s4Chapter7FormulaCards: MathsFlashcard[] = [
     "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
     "section": "7.1 · Vertex coordinates",
     "type": "formula",
-    "prompt": "Given y = a(x + b/2a)² − (b² − 4ac)/4a, where a ≠ 0, what are the coordinates of the vertex?",
-    "formula": "\\left(-\\frac{b}{2a},\\frac{4ac-b^2}{4a}\\right)",
-    "explanation": "a ≠ 0"
+
+prompt: "Given the quadratic function below (a ≠ 0), what are the coordinates of the vertex?",
+questionFormula: "y=a\\left(x+\\frac{b}{2a}\\right)^2-\\frac{b^2-4ac}{4a}",
+formula: "\\left(-\\frac{b}{2a},\\frac{4ac-b^2}{4a}\\right)",
+explanation: "a ≠ 0",
   },
   {
     "id": "s4-c7-formula-04",
@@ -43,9 +45,12 @@ export const s4Chapter7FormulaCards: MathsFlashcard[] = [
     "chapterTitle": "More about Quadratic Functions, Quadratic Equations and Complex Numbers",
     "section": "7.2 · Axis of quadratic",
     "type": "formula",
-    "prompt": "Given y = a(x + b/2a)² − (b² − 4ac)/4a, where a ≠ 0, what is the equation of the axis of symmetry?",
-    "formula": "x=-\\frac{b}{2a}",
-    "explanation": "a ≠ 0"
+
+prompt: "Given the quadratic function below (a ≠ 0), what is the equation of the axis of symmetry?",
+questionFormula: "y=a\\left(x+\\frac{b}{2a}\\right)^2-\\frac{b^2-4ac}{4a}",
+formula: "x=-\\frac{b}{2a}",
+explanation: "a ≠ 0",
+
   },
   {
     "id": "s4-c7-formula-05",
