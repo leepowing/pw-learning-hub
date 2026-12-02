@@ -82,8 +82,8 @@ export const lessons:Lesson[] = [
         "q": "A ball follows h(t) = −5t² + 20t + 1 metres. Find the maximum height and when it occurs.",
         "steps": [
           "t=-\\frac{20}{2(-5)}=2\\text{ s}",
-          "h(2)=-5(2)^2+20(2)+1",
-          "h_\\max=21\\text{ m}"
+          "h(2)=-5(2)^2+20(2)+1=21",
+          "h_{\\mathrm{max}}=21\\,\\mathrm{m}"
         ],
         "reason": "The coefficient of t² is negative and the vertex occurs within the physical time domain.",
         "diagram": "projectile"
