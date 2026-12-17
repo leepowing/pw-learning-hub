@@ -1,0 +1,278 @@
+import type { MathsFlashcard } from "@/data/maths/flashcards/types";
+export const s4Chapter9LessonCards: MathsFlashcard[] = [
+  {
+    "id": "S4-CH9-LESSON-9.1-001",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.1 Solving Simultaneous Equations by Graphical Method",
+    "type": "rule",
+    "prompt": "Find the intersections of y=x²−2x and y=x.",
+    "formula": "(x,y)=(0,0)\\ \\mathrm{or}\\ (3,3)",
+    "explanation": "Both equations hold at each intersection."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.1-002",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.1 Solving Simultaneous Equations by Graphical Method",
+    "type": "rule",
+    "prompt": "Find the point where y=2x−4 touches y=x²−2x.",
+    "formula": "(x,y)=(2,0)",
+    "explanation": "The repeated x-root corresponds to one intersection."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.1-003",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.1 Solving Simultaneous Equations by Graphical Method",
+    "type": "rule",
+    "prompt": "What does a graphical solution represent?",
+    "formula": "\\text{Read both coordinates from the axes.}",
+    "explanation": "Graphical readings may be approximate."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.1-004",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.1 Solving Simultaneous Equations by Graphical Method",
+    "type": "rule",
+    "prompt": "Solve y=x²−2x and y=0.",
+    "formula": "(0,0),\\ (2,0)",
+    "explanation": "Check all original constraints."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.1-005",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.1 Solving Simultaneous Equations by Graphical Method",
+    "type": "rule",
+    "prompt": "How many solutions when y=x²−2x and y=2x−4?",
+    "formula": "1",
+    "explanation": "Check all original constraints."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.1-006",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.1 Solving Simultaneous Equations by Graphical Method",
+    "type": "rule",
+    "prompt": "What common mistake should be avoided in this section?",
+    "formula": "\\text{See the explanation.}",
+    "explanation": "The solutions are intersections of BOTH specified graphs, not necessarily intersections with the x-axis."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.2-001",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
+    "type": "rule",
+    "prompt": "Solve the system exactly.",
+    "formula": "(x,y)=(2,-2)\\ \\mathrm{or}\\ (4,2)",
+    "explanation": "Substitute each x back into the linear equation."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.2-002",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
+    "type": "rule",
+    "prompt": "How many real solutions can a linear–quadratic system have?",
+    "formula": "\\Delta<0\\Rightarrow 0",
+    "explanation": "Assumes the reduced equation is genuinely quadratic (a ≠ 0)."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.2-003",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
+    "type": "rule",
+    "prompt": "Find k for exactly one real solution.",
+    "formula": "k=4",
+    "explanation": "Tangency occurs when the discriminant is zero."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.2-004",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
+    "type": "rule",
+    "prompt": "Solve y=x² and y=3x.",
+    "formula": "(0,0),\\ (3,9)",
+    "explanation": "Check all original constraints."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.2-005",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
+    "type": "rule",
+    "prompt": "For x²−6x+k=0 to have one real root, find k.",
+    "formula": "9",
+    "explanation": "Check all original constraints."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.2-006",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
+    "type": "rule",
+    "prompt": "What common mistake should be avoided in this section?",
+    "formula": "\\text{See the explanation.}",
+    "explanation": "Substitute each admissible x back into an original equation and give both coordinates."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.3-001",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.3 Equations Reducible to Quadratic Equations",
+    "type": "rule",
+    "prompt": "Solve the equation.",
+    "formula": "x=3\\ \\mathrm{or}\\ x=-\\frac14",
+    "explanation": "Both roots satisfy x ≠ 0 and the original equation."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.3-002",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.3 Equations Reducible to Quadratic Equations",
+    "type": "rule",
+    "prompt": "Solve exactly over the real numbers.",
+    "formula": "x=\\pm1,\\ \\pm2",
+    "explanation": "Return from u to x and check that u is non-negative."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.3-003",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.3 Equations Reducible to Quadratic Equations",
+    "type": "rule",
+    "prompt": "Solve and check in the original equation.",
+    "formula": "x=3\\quad(\\text{reject }-2)",
+    "explanation": "The original square root is non-negative."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.3-004",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.3 Equations Reducible to Quadratic Equations",
+    "type": "rule",
+    "prompt": "Solve x⁴−10x²+9=0.",
+    "formula": "x=\\pm1,\\ \\pm3",
+    "explanation": "Check all original constraints."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.3-005",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.3 Equations Reducible to Quadratic Equations",
+    "type": "rule",
+    "prompt": "Solve √(x+2)=x.",
+    "formula": "x=2",
+    "explanation": "Check all original constraints."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.3-006",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.3 Equations Reducible to Quadratic Equations",
+    "type": "rule",
+    "prompt": "What common mistake should be avoided in this section?",
+    "formula": "\\text{See the explanation.}",
+    "explanation": "Check the original denominator and substitute every candidate into the ORIGINAL equation."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.4-001",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.4 Practical Problems",
+    "type": "rule",
+    "prompt": "Two people miss a £1680 party. Each remaining person pays £20 more. Find the original number.",
+    "formula": "x=14\\quad(\\text{reject }-12)",
+    "explanation": "A number of people must be a positive whole number exceeding 2."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.4-002",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.4 Practical Problems",
+    "type": "rule",
+    "prompt": "A 10 km journey is 10 minutes quicker at 2 km/h faster. Find the original speed.",
+    "formula": "x=10\\ \\mathrm{km/h}",
+    "explanation": "The negative root cannot represent a speed."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.4-003",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.4 Practical Problems",
+    "type": "rule",
+    "prompt": "Two workers finish in 6 days. One alone needs 5 days more than the other; find the slower time.",
+    "formula": "x=15\\ \\text{days (slower); the other needs 10 days}",
+    "explanation": "Reject x=2 because it makes the other time negative."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.4-004",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.4 Practical Problems",
+    "type": "rule",
+    "prompt": "A two-digit number increases by 45 when its digits are reversed; their product is 24. Find the number.",
+    "formula": "N=38",
+    "explanation": "Digits are whole numbers from 0 to 9 and the tens digit is nonzero."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.4-005",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.4 Practical Problems",
+    "type": "rule",
+    "prompt": "A 12 km trip is 30 minutes quicker at 2 km/h faster. Find original speed.",
+    "formula": "6\\ \\mathrm{km/h}",
+    "explanation": "Check all original constraints."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.4-006",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.4 Practical Problems",
+    "type": "rule",
+    "prompt": "Two numbers differ by 5 and have product 24; find positive numbers.",
+    "formula": "3,\\ 8",
+    "explanation": "Check all original constraints."
+  },
+  {
+    "id": "S4-CH9-LESSON-9.4-007",
+    "level": "s4",
+    "chapter": 9,
+    "chapterTitle": "More about Equations",
+    "section": "9.4 Practical Problems",
+    "type": "rule",
+    "prompt": "What common mistake should be avoided in this section?",
+    "formula": "\\text{See the explanation.}",
+    "explanation": "Interpret the variables and reject mathematically valid roots that violate the original story."
+  }
+];
