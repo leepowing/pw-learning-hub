@@ -1,0 +1,278 @@
+import type { MathsFlashcard } from "@/data/maths/flashcards/types";
+export const s4Chapter10LessonCards: MathsFlashcard[] = [
+  {
+    "id": "S4-CH10-LESSON-10.1-001",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.1 Laws of Rational Indices",
+    "type": "rule",
+    "prompt": "Find the real cube root of −125 and all real solutions of x²=16.",
+    "formula": "x=\\pm\\sqrt{16}=\\pm4",
+    "explanation": "Odd roots preserve a negative sign; squaring permits both positive and negative solutions."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.1-002",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.1 Laws of Rational Indices",
+    "type": "rule",
+    "prompt": "Evaluate 16^(3/4) exactly.",
+    "formula": "=2^3=8",
+    "explanation": "Evaluate the positive fourth root first, then raise it to the third power."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.1-003",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.1 Laws of Rational Indices",
+    "type": "rule",
+    "prompt": "Simplify 2^(5/3) × 2^(1/3) and 3^(−2).",
+    "formula": "3^{-2}=\\frac1{3^2}=\\frac19",
+    "explanation": "Use the same-base multiplication rule and the negative-index law."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.1-004",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.1 Laws of Rational Indices",
+    "type": "rule",
+    "prompt": "Evaluate 27^(2/3).",
+    "formula": "9",
+    "explanation": "Apply the index laws and check the stated domain."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.1-005",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.1 Laws of Rational Indices",
+    "type": "rule",
+    "prompt": "Evaluate 5^0 + 2^(−3).",
+    "formula": "\\frac98",
+    "explanation": "Apply the index laws and check the stated domain."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.1-006",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.1 Laws of Rational Indices",
+    "type": "rule",
+    "prompt": "Explain the difference between √25 and solutions to x²=25.",
+    "formula": "\\sqrt{25}=5,\\quad x=\\pm5",
+    "explanation": "Principal root vs two equation roots."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.2-001",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.2 Equations Involving Indices",
+    "type": "rule",
+    "prompt": "Solve x^(2/3)=9 over the reals.",
+    "formula": "x=\\pm27",
+    "explanation": "Cubing both values gives two real solutions; verify both in the original equation."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.2-002",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.2 Equations Involving Indices",
+    "type": "rule",
+    "prompt": "Solve 2^(2x−1)=8.",
+    "formula": "x=2",
+    "explanation": "The exponential function is one-to-one for a positive base other than 1."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.2-003",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.2 Equations Involving Indices",
+    "type": "rule",
+    "prompt": "Solve the equation.",
+    "formula": "2^x=1\\text{ or }4\\Rightarrow x=0\\text{ or }2",
+    "explanation": "Only positive values of u can equal 2^x; both candidates verify."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.2-004",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.2 Equations Involving Indices",
+    "type": "rule",
+    "prompt": "Solve 3^(x+1)=81.",
+    "formula": "3",
+    "explanation": "Apply the index laws and check the stated domain."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.2-005",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.2 Equations Involving Indices",
+    "type": "rule",
+    "prompt": "Solve 3^(2x) − 10·3^x + 9=0.",
+    "formula": "x=0\\text{ or }x=2",
+    "explanation": "Apply the index laws and check the stated domain."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.2-006",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.2 Equations Involving Indices",
+    "type": "rule",
+    "prompt": "Solve 4^(x−1)=16.",
+    "formula": "x=3",
+    "explanation": "Write 16 as 4²."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.3-001",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.3 Exponential Functions",
+    "type": "rule",
+    "prompt": "Find y when x=−2, 0 and 3.",
+    "formula": "2^3=8",
+    "explanation": "Apply negative, zero and positive powers to locate exact graph points."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.3-002",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.3 Exponential Functions",
+    "type": "rule",
+    "prompt": "Give three exact points on y=(1/2)^x.",
+    "formula": "x=2\\Rightarrow y=\\frac14",
+    "explanation": "The identity (1/2)^x=2^(−x) changes x to −x."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.3-003",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.3 Exponential Functions",
+    "type": "rule",
+    "prompt": "State the intercepts of y=3^x.",
+    "formula": "3^x>0\\ \\forall x\\in\\mathbb R\\Rightarrow\\text{no x-intercept}",
+    "explanation": "All real powers of a positive base are positive."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.3-004",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.3 Exponential Functions",
+    "type": "rule",
+    "prompt": "Find the starting value and the amount after two years.",
+    "formula": "N(2)=500\\times1.44=720",
+    "explanation": "A 20% increase per year multiplies by 1.2 each year."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.3-005",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.3 Exponential Functions",
+    "type": "rule",
+    "prompt": "Find (1/2)^(−3).",
+    "formula": "8",
+    "explanation": "Apply the index laws and check the stated domain."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.3-006",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.3 Exponential Functions",
+    "type": "rule",
+    "prompt": "Find 200(0.8)^2 exactly.",
+    "formula": "128",
+    "explanation": "Apply the index laws and check the stated domain."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.3-007",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.3 Exponential Functions",
+    "type": "rule",
+    "prompt": "State the horizontal asymptote for y=2^x.",
+    "formula": "y=0",
+    "explanation": "The graph approaches but never meets the x-axis."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.3-008",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.3 Exponential Functions",
+    "type": "rule",
+    "prompt": "For y=2^x, calculate y when x=−1.",
+    "formula": "y=\\frac12",
+    "explanation": "Negative exponents represent reciprocals."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.4-001",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
+    "type": "rule",
+    "prompt": "Use the product property to simplify √(9×16).",
+    "formula": "=3\\times4=12",
+    "explanation": "Both positive roots multiply to the positive square root of the product."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.4-002",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
+    "type": "rule",
+    "prompt": "Prove a^(1/2)×a^(1/2)=a for a>0.",
+    "formula": "=a=a^{\\frac12+\\frac12}",
+    "explanation": "The non-negative square root multiplied by itself equals a."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.4-003",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
+    "type": "rule",
+    "prompt": "Show that 2^(−3)=1/8.",
+    "formula": "=\\frac1{8}",
+    "explanation": "Subtract the exponents when dividing non-zero equal bases."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.4-004",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
+    "type": "rule",
+    "prompt": "Simplify √[3](8×27).",
+    "formula": "6",
+    "explanation": "Apply the index laws and check the stated domain."
+  },
+  {
+    "id": "S4-CH10-LESSON-10.4-005",
+    "level": "s4",
+    "chapter": 10,
+    "chapterTitle": "Exponential Functions",
+    "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
+    "type": "rule",
+    "prompt": "Simplify a^(1/3)a^(2/3), for a>0.",
+    "formula": "a",
+    "explanation": "Apply the index laws and check the stated domain."
+  }
+];

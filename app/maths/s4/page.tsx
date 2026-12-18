@@ -73,6 +73,11 @@ export default function S4MathematicsPage() {
           <span className="details"><span className="label">CHAPTER 9</span><strong>More about Equations</strong></span>
           <span className="start">Start &rarr;</span>
         </Link>
+        <Link className="chapter" href="/maths/s4/chapter-10">
+          <span className="number">10</span>
+          <span className="details"><span className="label">CHAPTER 10</span><strong>Exponential Functions</strong></span>
+          <span className="start">Start &rarr;</span>
+        </Link>
       </div>
       <p className="note">Additional chapters will be added as their lessons are developed.</p>
       <style jsx>{`
