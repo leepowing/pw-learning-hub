@@ -26,7 +26,7 @@ export default function S4Chapter10LessonFlashcardsPage() {
 
   return <main className="chapter-ten-flashcards">
     <Link className="back" href="/maths/s4/chapter-10">← Back to Chapter 10</Link>
-    <p className="eyebrow">S4 · CHAPTER 9 · LESSON FLASHCARDS</p>
+    <p className="eyebrow">S4 · CHAPTER 10 · LESSON FLASHCARDS</p>
     <h1>Exponential Functions</h1>
     <p className="intro">Revise worked examples, applications and common mistakes across Sections 10.1–10.4. These lesson cards are separate from S4 Formula Flashcards.</p>
     {session ? <>

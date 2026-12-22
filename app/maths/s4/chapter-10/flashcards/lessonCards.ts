@@ -7,9 +7,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.1 Laws of Rational Indices",
     "type": "rule",
-    "prompt": "Find the real cube root of −125 and all real solutions of x²=16.",
-    "formula": "x=\\pm\\sqrt{16}=\\pm4",
-    "explanation": "Odd roots preserve a negative sign; squaring permits both positive and negative solutions."
+    "prompt": "Find the real cube root and all real solutions.",
+    "formula": "\\sqrt[3]{-125}=-5,\\quad x=\\pm4",
+    "explanation": "Odd roots preserve a negative sign; squaring permits both positive and negative solutions.",
+    "questionFormula": "\\sqrt[3]{-125},\\quad x^2=16"
   },
   {
     "id": "S4-CH10-LESSON-10.1-002",
@@ -18,9 +19,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.1 Laws of Rational Indices",
     "type": "rule",
-    "prompt": "Evaluate 16^(3/4) exactly.",
-    "formula": "=2^3=8",
-    "explanation": "Evaluate the positive fourth root first, then raise it to the third power."
+    "prompt": "Evaluate exactly.",
+    "formula": "16^{\\frac34}=\\left(\\sqrt[4]{16}\\right)^3=8",
+    "explanation": "Evaluate the positive fourth root first, then raise it to the third power.",
+    "questionFormula": "16^{\\frac34}"
   },
   {
     "id": "S4-CH10-LESSON-10.1-003",
@@ -29,9 +31,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.1 Laws of Rational Indices",
     "type": "rule",
-    "prompt": "Simplify 2^(5/3) × 2^(1/3) and 3^(−2).",
-    "formula": "3^{-2}=\\frac1{3^2}=\\frac19",
-    "explanation": "Use the same-base multiplication rule and the negative-index law."
+    "prompt": "Simplify both expressions.",
+    "formula": "2^{\\frac53}\\times 2^{\\frac13}=4,\\quad 3^{-2}=\\frac19",
+    "explanation": "Use the same-base multiplication rule and the negative-index law.",
+    "questionFormula": "2^{\\frac53}\\times2^{\\frac13},\\quad 3^{-2}"
   },
   {
     "id": "S4-CH10-LESSON-10.1-004",
@@ -40,9 +43,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.1 Laws of Rational Indices",
     "type": "rule",
-    "prompt": "Evaluate 27^(2/3).",
-    "formula": "9",
-    "explanation": "Apply the index laws and check the stated domain."
+    "prompt": "Evaluate exactly.",
+    "formula": "27^{\\frac23}=9",
+    "explanation": "Apply the index laws and check the stated domain.",
+    "questionFormula": "27^{\\frac23}"
   },
   {
     "id": "S4-CH10-LESSON-10.1-005",
@@ -51,9 +55,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.1 Laws of Rational Indices",
     "type": "rule",
-    "prompt": "Evaluate 5^0 + 2^(−3).",
-    "formula": "\\frac98",
-    "explanation": "Apply the index laws and check the stated domain."
+    "prompt": "Evaluate.",
+    "formula": "5^0+2^{-3}=\\frac98",
+    "explanation": "Apply the index laws and check the stated domain.",
+    "questionFormula": "5^0+2^{-3}"
   },
   {
     "id": "S4-CH10-LESSON-10.1-006",
@@ -62,9 +67,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.1 Laws of Rational Indices",
     "type": "rule",
-    "prompt": "Explain the difference between √25 and solutions to x²=25.",
+    "prompt": "Compare the principal square root with the real solutions.",
     "formula": "\\sqrt{25}=5,\\quad x=\\pm5",
-    "explanation": "Principal root vs two equation roots."
+    "explanation": "Principal root vs two equation roots.",
+    "questionFormula": "\\sqrt{25}\\quad\\text{and}\\quad x^2=25"
   },
   {
     "id": "S4-CH10-LESSON-10.2-001",
@@ -73,9 +79,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.2 Equations Involving Indices",
     "type": "rule",
-    "prompt": "Solve x^(2/3)=9 over the reals.",
+    "prompt": "Solve over the real numbers.",
     "formula": "x=\\pm27",
-    "explanation": "Cubing both values gives two real solutions; verify both in the original equation."
+    "explanation": "Cubing both values gives two real solutions; verify both in the original equation.",
+    "questionFormula": "x^{\\frac23}=9"
   },
   {
     "id": "S4-CH10-LESSON-10.2-002",
@@ -84,9 +91,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.2 Equations Involving Indices",
     "type": "rule",
-    "prompt": "Solve 2^(2x−1)=8.",
+    "prompt": "Solve the equation.",
     "formula": "x=2",
-    "explanation": "The exponential function is one-to-one for a positive base other than 1."
+    "explanation": "The exponential function is one-to-one for a positive base other than 1.",
+    "questionFormula": "2^{2x-1}=8"
   },
   {
     "id": "S4-CH10-LESSON-10.2-003",
@@ -97,7 +105,8 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "type": "rule",
     "prompt": "Solve the equation.",
     "formula": "2^x=1\\text{ or }4\\Rightarrow x=0\\text{ or }2",
-    "explanation": "Only positive values of u can equal 2^x; both candidates verify."
+    "explanation": "Only positive values of u can equal 2^x; both candidates verify.",
+    "questionFormula": "2^{2x}-5\\cdot2^x+4=0"
   },
   {
     "id": "S4-CH10-LESSON-10.2-004",
@@ -106,9 +115,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.2 Equations Involving Indices",
     "type": "rule",
-    "prompt": "Solve 3^(x+1)=81.",
-    "formula": "3",
-    "explanation": "Apply the index laws and check the stated domain."
+    "prompt": "Solve the equation.",
+    "formula": "x=3",
+    "explanation": "Apply the index laws and check the stated domain.",
+    "questionFormula": "3^{x+1}=81"
   },
   {
     "id": "S4-CH10-LESSON-10.2-005",
@@ -117,9 +127,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.2 Equations Involving Indices",
     "type": "rule",
-    "prompt": "Solve 3^(2x) − 10·3^x + 9=0.",
+    "prompt": "Solve the equation.",
     "formula": "x=0\\text{ or }x=2",
-    "explanation": "Apply the index laws and check the stated domain."
+    "explanation": "Apply the index laws and check the stated domain.",
+    "questionFormula": "3^{2x}-10\\cdot3^x+9=0"
   },
   {
     "id": "S4-CH10-LESSON-10.2-006",
@@ -128,9 +139,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.2 Equations Involving Indices",
     "type": "rule",
-    "prompt": "Solve 4^(x−1)=16.",
+    "prompt": "Solve the equation.",
     "formula": "x=3",
-    "explanation": "Write 16 as 4²."
+    "explanation": "Write 16 as 4².",
+    "questionFormula": "4^{x-1}=16"
   },
   {
     "id": "S4-CH10-LESSON-10.3-001",
@@ -139,9 +151,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.3 Exponential Functions",
     "type": "rule",
-    "prompt": "Find y when x=−2, 0 and 3.",
-    "formula": "2^3=8",
-    "explanation": "Apply negative, zero and positive powers to locate exact graph points."
+    "prompt": "Find the corresponding values of y.",
+    "formula": "\\left(-2,\\frac14\\right),\\ (0,1),\\ (3,8)",
+    "explanation": "Apply negative, zero and positive powers to locate exact graph points.",
+    "questionFormula": "y=2^x,\\quad x=-2,0,3"
   },
   {
     "id": "S4-CH10-LESSON-10.3-002",
@@ -150,9 +163,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.3 Exponential Functions",
     "type": "rule",
-    "prompt": "Give three exact points on y=(1/2)^x.",
-    "formula": "x=2\\Rightarrow y=\\frac14",
-    "explanation": "The identity (1/2)^x=2^(−x) changes x to −x."
+    "prompt": "Give three exact points on the curve.",
+    "formula": "(-1,2),\\ (0,1),\\ (2,\\frac14)",
+    "explanation": "The identity (1/2)^x=2^(−x) changes x to −x.",
+    "questionFormula": "y=\\left(\\frac12\\right)^x"
   },
   {
     "id": "S4-CH10-LESSON-10.3-003",
@@ -161,9 +175,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.3 Exponential Functions",
     "type": "rule",
-    "prompt": "State the intercepts of y=3^x.",
-    "formula": "3^x>0\\ \\forall x\\in\\mathbb R\\Rightarrow\\text{no x-intercept}",
-    "explanation": "All real powers of a positive base are positive."
+    "prompt": "State the intercepts.",
+    "formula": "(0,1),\\quad\\text{no x-intercept}",
+    "explanation": "All real powers of a positive base are positive.",
+    "questionFormula": "y=3^x"
   },
   {
     "id": "S4-CH10-LESSON-10.3-004",
@@ -172,9 +187,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.3 Exponential Functions",
     "type": "rule",
-    "prompt": "Find the starting value and the amount after two years.",
-    "formula": "N(2)=500\\times1.44=720",
-    "explanation": "A 20% increase per year multiplies by 1.2 each year."
+    "prompt": "Find the starting value and the value after two years.",
+    "formula": "N(0)=500,\\quad N(2)=720",
+    "explanation": "A 20% increase per year multiplies by 1.2 each year.",
+    "questionFormula": "N(t)=500(1.2)^t"
   },
   {
     "id": "S4-CH10-LESSON-10.3-005",
@@ -183,9 +199,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.3 Exponential Functions",
     "type": "rule",
-    "prompt": "Find (1/2)^(−3).",
-    "formula": "8",
-    "explanation": "Apply the index laws and check the stated domain."
+    "prompt": "Evaluate.",
+    "formula": "\\left(\\frac12\\right)^{-3}=8",
+    "explanation": "Apply the index laws and check the stated domain.",
+    "questionFormula": "\\left(\\frac12\\right)^{-3}"
   },
   {
     "id": "S4-CH10-LESSON-10.3-006",
@@ -194,9 +211,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.3 Exponential Functions",
     "type": "rule",
-    "prompt": "Find 200(0.8)^2 exactly.",
-    "formula": "128",
-    "explanation": "Apply the index laws and check the stated domain."
+    "prompt": "Evaluate exactly.",
+    "formula": "200(0.8)^2=128",
+    "explanation": "Apply the index laws and check the stated domain.",
+    "questionFormula": "200(0.8)^2"
   },
   {
     "id": "S4-CH10-LESSON-10.3-007",
@@ -205,9 +223,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.3 Exponential Functions",
     "type": "rule",
-    "prompt": "State the horizontal asymptote for y=2^x.",
+    "prompt": "State the horizontal asymptote.",
     "formula": "y=0",
-    "explanation": "The graph approaches but never meets the x-axis."
+    "explanation": "The graph approaches but never meets the x-axis.",
+    "questionFormula": "y=2^x"
   },
   {
     "id": "S4-CH10-LESSON-10.3-008",
@@ -216,9 +235,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.3 Exponential Functions",
     "type": "rule",
-    "prompt": "For y=2^x, calculate y when x=−1.",
+    "prompt": "Find the value of y.",
     "formula": "y=\\frac12",
-    "explanation": "Negative exponents represent reciprocals."
+    "explanation": "Negative exponents represent reciprocals.",
+    "questionFormula": "y=2^x,\\quad x=-1"
   },
   {
     "id": "S4-CH10-LESSON-10.4-001",
@@ -227,9 +247,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
     "type": "rule",
-    "prompt": "Use the product property to simplify √(9×16).",
-    "formula": "=3\\times4=12",
-    "explanation": "Both positive roots multiply to the positive square root of the product."
+    "prompt": "Simplify using the product property.",
+    "formula": "\\sqrt{9\\times16}=3\\times4=12",
+    "explanation": "Both positive roots multiply to the positive square root of the product.",
+    "questionFormula": "\\sqrt{9\\times16}"
   },
   {
     "id": "S4-CH10-LESSON-10.4-002",
@@ -238,9 +259,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
     "type": "rule",
-    "prompt": "Prove a^(1/2)×a^(1/2)=a for a>0.",
-    "formula": "=a=a^{\\frac12+\\frac12}",
-    "explanation": "The non-negative square root multiplied by itself equals a."
+    "prompt": "Prove the identity.",
+    "formula": "\\sqrt a\\sqrt a=a\\quad(a>0)",
+    "explanation": "The non-negative square root multiplied by itself equals a.",
+    "questionFormula": "a^{\\frac12}\\times a^{\\frac12}=a\\quad(a>0)"
   },
   {
     "id": "S4-CH10-LESSON-10.4-003",
@@ -249,9 +271,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
     "type": "rule",
-    "prompt": "Show that 2^(−3)=1/8.",
-    "formula": "=\\frac1{8}",
-    "explanation": "Subtract the exponents when dividing non-zero equal bases."
+    "prompt": "Show the identity using the laws of indices.",
+    "formula": "2^{-3}=\\frac1{2^3}=\\frac18",
+    "explanation": "Subtract the exponents when dividing non-zero equal bases.",
+    "questionFormula": "2^{-3}=\\frac18"
   },
   {
     "id": "S4-CH10-LESSON-10.4-004",
@@ -260,9 +283,10 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
     "type": "rule",
-    "prompt": "Simplify √[3](8×27).",
-    "formula": "6",
-    "explanation": "Apply the index laws and check the stated domain."
+    "prompt": "Simplify.",
+    "formula": "\\sqrt[3]{8\\times27}=6",
+    "explanation": "Apply the index laws and check the stated domain.",
+    "questionFormula": "\\sqrt[3]{8\\times27}"
   },
   {
     "id": "S4-CH10-LESSON-10.4-005",
@@ -271,8 +295,9 @@ export const s4Chapter10LessonCards: MathsFlashcard[] = [
     "chapterTitle": "Exponential Functions",
     "section": "10.4 Superfood in Mathematics: Proof of Index Laws for Rational Indices",
     "type": "rule",
-    "prompt": "Simplify a^(1/3)a^(2/3), for a>0.",
-    "formula": "a",
-    "explanation": "Apply the index laws and check the stated domain."
+    "prompt": "Simplify.",
+    "formula": "a^{\\frac13}a^{\\frac23}=a",
+    "explanation": "Apply the index laws and check the stated domain.",
+    "questionFormula": "a^{\\frac13}a^{\\frac23}\\quad(a>0)"
   }
 ];
