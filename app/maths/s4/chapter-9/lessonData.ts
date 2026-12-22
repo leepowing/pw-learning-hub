@@ -11,7 +11,7 @@ export const lessons:Lesson[] = [
         "name": "Intersection means a common solution",
         "info": "A pair (x,y) solves both equations exactly when it lies on both graphs.",
         "formula": "\\begin{cases}y=x^2-2x\\\\y=x\\end{cases}",
-        "q": "Find the intersections of y=x²−2x and y=x.",
+        "q": "Find the intersections of $y=x^2-2x$ and $y=x$.",
         "steps": [
           "x^2-2x=x",
           "x^2-3x=x(x-3)=0",
@@ -24,7 +24,7 @@ export const lessons:Lesson[] = [
         "name": "Tangency gives one solution",
         "info": "A straight line may touch a parabola once; treat that contact as one solution.",
         "formula": "\\begin{cases}y=x^2-2x\\\\y=2x-4\\end{cases}",
-        "q": "Find the point where y=2x−4 touches y=x²−2x.",
+        "q": "Find the point where $y=2x-4$ touches $y=x^2-2x$.",
         "steps": [
           "x^2-2x=2x-4",
           "(x-2)^2=0",
@@ -50,11 +50,11 @@ export const lessons:Lesson[] = [
     "correction": "The solutions are intersections of BOTH specified graphs, not necessarily intersections with the x-axis.",
     "practice": [
       {
-        "q": "Solve y=x²−2x and y=0.",
+        "q": "Solve $y=x^2-2x$ and $y=0$.",
         "a": "(0,0),\\ (2,0)"
       },
       {
-        "q": "How many solutions when y=x²−2x and y=2x−4?",
+        "q": "How many solutions when $y=x^2-2x$ and $y=2x-4$?",
         "a": "1"
       }
     ],
@@ -114,11 +114,11 @@ export const lessons:Lesson[] = [
     "correction": "Substitute each admissible x back into an original equation and give both coordinates.",
     "practice": [
       {
-        "q": "Solve y=x² and y=3x.",
+        "q": "Solve $y=x^2$ and $y=3x$.",
         "a": "(0,0),\\ (3,9)"
       },
       {
-        "q": "For x²−6x+k=0 to have one real root, find k.",
+        "q": "For $x^2-6x+k=0$ to have one real root, find k.",
         "a": "9"
       }
     ],
@@ -144,12 +144,12 @@ export const lessons:Lesson[] = [
           "(4x+1)(x-3)=0",
           "x=3\\ \\mathrm{or}\\ x=-\\frac14"
         ],
-        "reason": "Both roots satisfy x ≠ 0 and the original equation.",
+        "reason": "Both roots satisfy $x\\\\ne0$ and the original equation.",
         "diagram": "restriction"
       },
       {
         "name": "Even powers by substitution",
-        "info": "For a biquadratic equation, set u=x² and solve the resulting quadratic.",
+        "info": "For a biquadratic equation, set $u=x^2$ and solve the resulting quadratic.",
         "formula": "x^4-5x^2+4=0",
         "q": "Solve exactly over the real numbers.",
         "steps": [
@@ -178,11 +178,11 @@ export const lessons:Lesson[] = [
     "correction": "Check the original denominator and substitute every candidate into the ORIGINAL equation.",
     "practice": [
       {
-        "q": "Solve x⁴−10x²+9=0.",
+        "q": "Solve $x^4-10x^2+9=0$.",
         "a": "x=\\pm1,\\ \\pm3"
       },
       {
-        "q": "Solve √(x+2)=x.",
+        "q": "Solve $\\\\sqrt{x+2}=x$.",
         "a": "x=2"
       }
     ],

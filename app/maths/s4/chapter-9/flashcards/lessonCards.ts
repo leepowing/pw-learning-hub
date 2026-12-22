@@ -7,9 +7,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.1 Solving Simultaneous Equations by Graphical Method",
     "type": "rule",
-    "prompt": "Find the intersections of y=x²−2x and y=x.",
+    "prompt": "Find the intersection points of the two graphs.",
     "formula": "(x,y)=(0,0)\\ \\mathrm{or}\\ (3,3)",
-    "explanation": "Both equations hold at each intersection."
+    "explanation": "Both equations hold at each intersection.",
+    "questionFormula": "\\begin{cases}y=x^2-2x\\\\y=x\\end{cases}"
   },
   {
     "id": "S4-CH9-LESSON-9.1-002",
@@ -18,9 +19,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.1 Solving Simultaneous Equations by Graphical Method",
     "type": "rule",
-    "prompt": "Find the point where y=2x−4 touches y=x²−2x.",
+    "prompt": "Find the point of tangency between the line and the parabola.",
     "formula": "(x,y)=(2,0)",
-    "explanation": "The repeated x-root corresponds to one intersection."
+    "explanation": "The repeated x-root corresponds to one intersection.",
+    "questionFormula": "\\begin{cases}y=x^2-2x\\\\y=2x-4\\end{cases}"
   },
   {
     "id": "S4-CH9-LESSON-9.1-003",
@@ -29,8 +31,8 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.1 Solving Simultaneous Equations by Graphical Method",
     "type": "rule",
-    "prompt": "What does a graphical solution represent?",
-    "formula": "\\text{Read both coordinates from the axes.}",
+    "prompt": "What does a graphical solution of two simultaneous equations represent?",
+    "formula": "\\text{A common point }(x,y)\\text{ on both graphs}",
     "explanation": "Graphical readings may be approximate."
   },
   {
@@ -40,9 +42,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.1 Solving Simultaneous Equations by Graphical Method",
     "type": "rule",
-    "prompt": "Solve y=x²−2x and y=0.",
+    "prompt": "Find the simultaneous solutions.",
     "formula": "(0,0),\\ (2,0)",
-    "explanation": "Check all original constraints."
+    "explanation": "Check all original constraints.",
+    "questionFormula": "\\begin{cases}y=x^2-2x\\\\y=0\\end{cases}"
   },
   {
     "id": "S4-CH9-LESSON-9.1-005",
@@ -51,9 +54,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.1 Solving Simultaneous Equations by Graphical Method",
     "type": "rule",
-    "prompt": "How many solutions when y=x²−2x and y=2x−4?",
+    "prompt": "How many real intersections do these graphs have?",
     "formula": "1",
-    "explanation": "Check all original constraints."
+    "explanation": "Check all original constraints.",
+    "questionFormula": "\\begin{cases}y=x^2-2x\\\\y=2x-4\\end{cases}"
   },
   {
     "id": "S4-CH9-LESSON-9.1-006",
@@ -62,8 +66,8 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.1 Solving Simultaneous Equations by Graphical Method",
     "type": "rule",
-    "prompt": "What common mistake should be avoided in this section?",
-    "formula": "\\text{See the explanation.}",
+    "prompt": "Why is reading only the x-intercepts of the parabola a mistake?",
+    "formula": "\\text{Use the explanation below.}",
     "explanation": "The solutions are intersections of BOTH specified graphs, not necessarily intersections with the x-axis."
   },
   {
@@ -73,9 +77,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
     "type": "rule",
-    "prompt": "Solve the system exactly.",
+    "prompt": "Solve this system exactly, giving both coordinates for each solution.",
     "formula": "(x,y)=(2,-2)\\ \\mathrm{or}\\ (4,2)",
-    "explanation": "Substitute each x back into the linear equation."
+    "explanation": "Substitute each x back into the linear equation.",
+    "questionFormula": "\\begin{cases}y=x^2-4x+2\\\\y=2x-6\\end{cases}"
   },
   {
     "id": "S4-CH9-LESSON-9.2-002",
@@ -84,9 +89,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
     "type": "rule",
-    "prompt": "How many real solutions can a linear–quadratic system have?",
-    "formula": "\\Delta<0\\Rightarrow 0",
-    "explanation": "Assumes the reduced equation is genuinely quadratic (a ≠ 0)."
+    "prompt": "A linear–quadratic system reduces to the quadratic below. How many real solutions are possible for each sign of the discriminant?",
+    "formula": "\\begin{aligned}\\Delta>0&:\\;2\\text{ solutions}\\\\\\Delta=0&:\\;1\\text{ solution}\\\\\\Delta<0&:\\;0\\text{ solutions}\\end{aligned}",
+    "explanation": "Assumes the reduced equation is genuinely quadratic (a ≠ 0).",
+    "questionFormula": "ax^2+bx+c=0,\\quad a\\ne0,\\quad \\Delta=b^2-4ac"
   },
   {
     "id": "S4-CH9-LESSON-9.2-003",
@@ -95,9 +101,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
     "type": "rule",
-    "prompt": "Find k for exactly one real solution.",
+    "prompt": "Find k so that the system has exactly one real solution.",
     "formula": "k=4",
-    "explanation": "Tangency occurs when the discriminant is zero."
+    "explanation": "Tangency occurs when the discriminant is zero.",
+    "questionFormula": "\\begin{cases}y=x^2\\\\y=4x-k\\end{cases}"
   },
   {
     "id": "S4-CH9-LESSON-9.2-004",
@@ -106,9 +113,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
     "type": "rule",
-    "prompt": "Solve y=x² and y=3x.",
+    "prompt": "Solve the simultaneous equations.",
     "formula": "(0,0),\\ (3,9)",
-    "explanation": "Check all original constraints."
+    "explanation": "Check all original constraints.",
+    "questionFormula": "\\begin{cases}y=x^2\\\\y=3x\\end{cases}"
   },
   {
     "id": "S4-CH9-LESSON-9.2-005",
@@ -117,9 +125,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
     "type": "rule",
-    "prompt": "For x²−6x+k=0 to have one real root, find k.",
+    "prompt": "Find k so that the equation has exactly one real root.",
     "formula": "9",
-    "explanation": "Check all original constraints."
+    "explanation": "Check all original constraints.",
+    "questionFormula": "x^2-6x+k=0"
   },
   {
     "id": "S4-CH9-LESSON-9.2-006",
@@ -128,8 +137,8 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.2 Solving Simultaneous Equations by Algebraic Method",
     "type": "rule",
-    "prompt": "What common mistake should be avoided in this section?",
-    "formula": "\\text{See the explanation.}",
+    "prompt": "After solving for x in a simultaneous system, what must you do before stating the solutions?",
+    "formula": "\\text{Find each }y\\text{-coordinate and check both equations.}",
     "explanation": "Substitute each admissible x back into an original equation and give both coordinates."
   },
   {
@@ -139,9 +148,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.3 Equations Reducible to Quadratic Equations",
     "type": "rule",
-    "prompt": "Solve the equation.",
+    "prompt": "Solve the equation, stating any excluded value.",
     "formula": "x=3\\ \\mathrm{or}\\ x=-\\frac14",
-    "explanation": "Both roots satisfy x ≠ 0 and the original equation."
+    "explanation": "Both roots satisfy x ≠ 0 and the original equation.",
+    "questionFormula": "\\left(4+\\frac3x\\right)(x-1)=10,\\quad x\\ne0"
   },
   {
     "id": "S4-CH9-LESSON-9.3-002",
@@ -150,9 +160,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.3 Equations Reducible to Quadratic Equations",
     "type": "rule",
-    "prompt": "Solve exactly over the real numbers.",
+    "prompt": "Solve the equation exactly over the real numbers.",
     "formula": "x=\\pm1,\\ \\pm2",
-    "explanation": "Return from u to x and check that u is non-negative."
+    "explanation": "Return from u to x and check that u is non-negative.",
+    "questionFormula": "x^4-5x^2+4=0"
   },
   {
     "id": "S4-CH9-LESSON-9.3-003",
@@ -161,9 +172,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.3 Equations Reducible to Quadratic Equations",
     "type": "rule",
-    "prompt": "Solve and check in the original equation.",
-    "formula": "x=3\\quad(\\text{reject }-2)",
-    "explanation": "The original square root is non-negative."
+    "prompt": "Solve the equation and reject any extraneous root.",
+    "formula": "x=3\\quad(\\text{reject }x=-2)",
+    "explanation": "The original square root is non-negative.",
+    "questionFormula": "\\sqrt{x+6}=x"
   },
   {
     "id": "S4-CH9-LESSON-9.3-004",
@@ -172,9 +184,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.3 Equations Reducible to Quadratic Equations",
     "type": "rule",
-    "prompt": "Solve x⁴−10x²+9=0.",
+    "prompt": "Solve the equation exactly over the real numbers.",
     "formula": "x=\\pm1,\\ \\pm3",
-    "explanation": "Check all original constraints."
+    "explanation": "Check all original constraints.",
+    "questionFormula": "x^4-10x^2+9=0"
   },
   {
     "id": "S4-CH9-LESSON-9.3-005",
@@ -183,9 +196,10 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.3 Equations Reducible to Quadratic Equations",
     "type": "rule",
-    "prompt": "Solve √(x+2)=x.",
+    "prompt": "Solve the equation over the real numbers.",
     "formula": "x=2",
-    "explanation": "Check all original constraints."
+    "explanation": "Check all original constraints.",
+    "questionFormula": "\\sqrt{x+2}=x"
   },
   {
     "id": "S4-CH9-LESSON-9.3-006",
@@ -194,8 +208,8 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.3 Equations Reducible to Quadratic Equations",
     "type": "rule",
-    "prompt": "What common mistake should be avoided in this section?",
-    "formula": "\\text{See the explanation.}",
+    "prompt": "Why must every candidate root be checked in the original fractional or radical equation?",
+    "formula": "\\text{Use the explanation below.}",
     "explanation": "Check the original denominator and substitute every candidate into the ORIGINAL equation."
   },
   {
@@ -205,8 +219,8 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.4 Practical Problems",
     "type": "rule",
-    "prompt": "Two people miss a £1680 party. Each remaining person pays £20 more. Find the original number.",
-    "formula": "x=14\\quad(\\text{reject }-12)",
+    "prompt": "A party costs £1680. Two people do not attend, so every remaining person pays £20 more. Find the original number of people.",
+    "formula": "x=14\\text{ people}\\quad(\\text{reject }x=-12)",
     "explanation": "A number of people must be a positive whole number exceeding 2."
   },
   {
@@ -216,7 +230,7 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.4 Practical Problems",
     "type": "rule",
-    "prompt": "A 10 km journey is 10 minutes quicker at 2 km/h faster. Find the original speed.",
+    "prompt": "A 10 km trip takes 10 minutes less when the speed increases by 2 km/h. Find the original speed in km/h.",
     "formula": "x=10\\ \\mathrm{km/h}",
     "explanation": "The negative root cannot represent a speed."
   },
@@ -227,8 +241,8 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.4 Practical Problems",
     "type": "rule",
-    "prompt": "Two workers finish in 6 days. One alone needs 5 days more than the other; find the slower time.",
-    "formula": "x=15\\ \\text{days (slower); the other needs 10 days}",
+    "prompt": "Two workers complete a job together in 6 days. One worker needs 5 days more than the other when working alone. Find the slower worker’s time.",
+    "formula": "15\\text{ days (slower)},\\quad10\\text{ days (faster)}",
     "explanation": "Reject x=2 because it makes the other time negative."
   },
   {
@@ -238,7 +252,7 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.4 Practical Problems",
     "type": "rule",
-    "prompt": "A two-digit number increases by 45 when its digits are reversed; their product is 24. Find the number.",
+    "prompt": "Reversing the digits of a two-digit number increases it by 45. The digit product is 24. Find the original number.",
     "formula": "N=38",
     "explanation": "Digits are whole numbers from 0 to 9 and the tens digit is nonzero."
   },
@@ -249,7 +263,7 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.4 Practical Problems",
     "type": "rule",
-    "prompt": "A 12 km trip is 30 minutes quicker at 2 km/h faster. Find original speed.",
+    "prompt": "A 12 km trip takes 30 minutes less when the speed increases by 2 km/h. Find the original speed in km/h.",
     "formula": "6\\ \\mathrm{km/h}",
     "explanation": "Check all original constraints."
   },
@@ -260,8 +274,8 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.4 Practical Problems",
     "type": "rule",
-    "prompt": "Two numbers differ by 5 and have product 24; find positive numbers.",
-    "formula": "3,\\ 8",
+    "prompt": "Two positive numbers differ by 5 and have product 24. Find both numbers.",
+    "formula": "\\text{Use the explanation below.}",
     "explanation": "Check all original constraints."
   },
   {
@@ -271,8 +285,8 @@ export const s4Chapter9LessonCards: MathsFlashcard[] = [
     "chapterTitle": "More about Equations",
     "section": "9.4 Practical Problems",
     "type": "rule",
-    "prompt": "What common mistake should be avoided in this section?",
-    "formula": "\\text{See the explanation.}",
+    "prompt": "Which contextual restrictions must be checked after solving a real-life equation?",
+    "formula": "\\text{Use the explanation below.}",
     "explanation": "Interpret the variables and reject mathematically valid roots that violate the original story."
   }
 ];
