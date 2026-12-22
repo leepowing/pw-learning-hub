@@ -9,7 +9,7 @@ export const lessons:Lesson[] = [
     "topics": [
       {
         "name": "The nth root and principal square root",
-        "info": "For even n, a negative number has no real nth root. The radical √a is the non-negative square root, not both roots of x²=a.",
+        "info": "For even $n$, a negative number has no real $n$th root. The radical $\\sqrt{a}$ is the non-negative square root, not both roots of $x^2=a$.",
         "formula": "\\sqrt{16}=4,\\quad x^2=16\\Rightarrow x=\\pm4",
         "q": "Find the real cube root and all real solutions.",
         "steps": [
@@ -47,8 +47,8 @@ export const lessons:Lesson[] = [
         "qMath": "2^{\\frac{5}{3}}\\times 2^{\\frac{1}{3}},\\qquad 3^{-2}"
       }
     ],
-    "mistake": "Confusing √16 with ±4, or treating a^(−2) as −a².",
-    "correction": "√16 = 4 is the principal root; solving x² = 16 gives x = ±4. A negative exponent means a reciprocal, for non-zero a.",
+    "mistake": "Confusing $\\sqrt{16}$ with $\\pm4$, or treating $a^{-2}$ as $-a^2$.",
+    "correction": "$\\sqrt{16}=4$ is the principal root; solving $x^2=16$ gives $x=\\pm4$. A negative exponent means a reciprocal for non-zero $a$.",
     "practice": [
       {
         "q": "Evaluate exactly.",
@@ -103,7 +103,7 @@ export const lessons:Lesson[] = [
       },
       {
         "name": "Substitution for exponential quadratics",
-        "info": "Set u=a^x (>0) when an equation contains both a^(2x) and a^x. Reject any non-positive u.",
+        "info": "Set $u=a^x>0$ when an equation contains both $a^{2x}$ and $a^x$. Reject any non-positive $u$.",
         "formula": "2^{2x}-5\\cdot2^x+4=0",
         "q": "Solve the equation using substitution.",
         "steps": [
@@ -111,13 +111,13 @@ export const lessons:Lesson[] = [
           "(u-1)(u-4)=0\\Rightarrow u=1\\text{ or }4",
           "2^x=1\\text{ or }4\\Rightarrow x=0\\text{ or }2"
         ],
-        "reason": "Only positive values of u can equal 2^x; both candidates verify.",
+        "reason": "Only positive values of $u$ can equal $2^x$; both candidates verify.",
         "diagram": "none",
         "qMath": "2^{2x}-5\\cdot 2^x+4=0"
       }
     ],
-    "mistake": "Discarding the negative solution of x^(2/3)=9, or accepting a negative u=2^x.",
-    "correction": "Check the actual definition: x^(2/3) is real for negative x, but 2^x is always positive.",
+    "mistake": "Discarding the negative solution of $x^{\\frac{2}{3}}=9$, or accepting a negative $u=2^x$.",
+    "correction": "Check the actual definition: $x^{\\frac{2}{3}}$ is real for negative $x$, but $2^x$ is always positive.",
     "practice": [
       {
         "q": "Solve.",
@@ -133,7 +133,7 @@ export const lessons:Lesson[] = [
     "summary": [
       "Check domains and confirm every candidate in the original equation.",
       "Equal positive bases other than 1 allow exponents to be equated.",
-      "For exponential quadratics use u=a^x>0."
+      "For exponential quadratics use $u=a^x>0$."
     ]
   },
   {
@@ -144,7 +144,7 @@ export const lessons:Lesson[] = [
     "topics": [
       {
         "name": "Growth: base greater than one",
-        "info": "For a>1, y=a^x increases, passes through (0,1), stays positive and has the x-axis as a horizontal asymptote.",
+        "info": "For $a>1$, $y=a^x$ increases, passes through $(0,1)$, stays positive and has the $x$-axis as a horizontal asymptote.",
         "formula": "y=2^x\\quad(2>1)",
         "q": "Find the corresponding values of y.",
         "steps": [
@@ -158,7 +158,7 @@ export const lessons:Lesson[] = [
       },
       {
         "name": "Decay and reflection",
-        "info": "If 0<a<1, y=a^x decreases and is always positive. Graphs y=a^x and y=(1/a)^x reflect in the y-axis.",
+        "info": "If $0<a<1$, $y=a^x$ decreases and is always positive. Graphs $y=a^x$ and $y=\\left(\\frac{1}{a}\\right)^x$ reflect in the $y$-axis.",
         "formula": "\\left(\\frac12\\right)^x=2^{-x}",
         "q": "Give three exact points on the curve.",
         "steps": [
@@ -166,13 +166,13 @@ export const lessons:Lesson[] = [
           "x=0\\Rightarrow y=1",
           "x=2\\Rightarrow y=\\frac14"
         ],
-        "reason": "The identity (1/2)^x=2^(−x) changes x to −x.",
+        "reason": "The identity $\\left(\\frac12\\right)^x=2^{-x}$ changes $x$ to $-x$.",
         "diagram": "decay",
         "qMath": "y=\\left(\\frac12\\right)^x"
       },
       {
         "name": "Domain, range and intercepts",
-        "info": "An exponential function y=a^x requires a>0 and a≠1 for the standard growth/decay models.",
+        "info": "An exponential function $y=a^x$ requires $a>0$ and $a\\ne1$ for the standard growth/decay models.",
         "formula": "\\mathrm{Domain}=\\mathbb R,\\quad\\mathrm{Range}=(0,\\infty)",
         "q": "State the x- and y-intercepts.",
         "steps": [
@@ -185,7 +185,7 @@ export const lessons:Lesson[] = [
       },
       {
         "name": "Exponential growth and decay models",
-        "info": "Interpret the starting value and the repeated multiplier in a^x. Distinguish increasing and decreasing quantities.",
+        "info": "Interpret the starting value and the repeated multiplier in $a^x$. Distinguish increasing and decreasing quantities.",
         "formula": "N(t)=500(1.2)^t",
         "q": "Find the initial value and the value after two years.",
         "steps": [
@@ -197,8 +197,8 @@ export const lessons:Lesson[] = [
         "qMath": "N(t)=500(1.2)^t"
       }
     ],
-    "mistake": "Sketching a curve that touches the x-axis, or assuming y=a^x can be negative.",
-    "correction": "For a>0, a≠1, the graph has range y>0 and approaches but never meets y=0.",
+    "mistake": "Sketching a curve that touches the $x$-axis, or assuming $y=a^x$ can be negative.",
+    "correction": "For $a>0$, $a\\ne1$, the graph has range $y>0$ and approaches but never meets $y=0$.",
     "practice": [
       {
         "q": "Evaluate.",
@@ -212,8 +212,8 @@ export const lessons:Lesson[] = [
       }
     ],
     "summary": [
-      "For y=a^x: a>1 means growth; 0<a<1 means decay.",
-      "Every graph passes through (0,1), with no x-intercept.",
+      "For $y=a^x$: $a>1$ means growth; $0<a<1$ means decay.",
+      "Every graph passes through $(0,1)$, with no $x$-intercept.",
       "Use plotted points calculated from the stated base and scale."
     ]
   },
@@ -239,7 +239,7 @@ export const lessons:Lesson[] = [
       {
         "name": "Derive the product law for rational indices",
         "info": "Express rational powers with a common denominator and use properties of roots.",
-        "formula": "a^pa^q=a^{p+q}\\quad(a>0)",
+        "formula": "a^p\\cdot a^q=a^{p+q}\\quad(a>0)",
         "q": "Prove the identity.",
         "steps": [
           "a^{\\frac12}a^{\\frac12}=\\sqrt a\\sqrt a",
@@ -263,7 +263,7 @@ export const lessons:Lesson[] = [
         "qMath": "2^{-3}=\\frac18"
       }
     ],
-    "mistake": "Claiming √(ab)=√a√b for arbitrary negative a and b in real arithmetic.",
+    "mistake": "Claiming $\\sqrt{ab}=\\sqrt a\\sqrt b$ for arbitrary negative $a$ and $b$ in real arithmetic.",
     "correction": "The real radical proof here assumes positive a and b; domain assumptions are essential.",
     "practice": [
       {
