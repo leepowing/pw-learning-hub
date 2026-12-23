@@ -10,8 +10,21 @@ export default function TriangleDiagram({kind}:{kind:string}){
   <text x="362" y="122" fontSize="13">x</text><text x="258" y="16" fontSize="13">y</text><text x="12" y="244" fontSize="12" fill="#475569">Reference angles are measured from the x-axis.</text>
  </svg>;
  if(kind==="sector")return <svg viewBox="0 0 500 250" role="img" aria-label="Circle sector with radius r and central angle theta" style={{width:"100%",maxWidth:620,display:"block",margin:"12px auto"}}><path d="M250 128L350 128A100 100 0 0 0 200 41Z" fill="#dbeafe" stroke="#047857" strokeWidth="2"/><line x1="250" y1="128" x2="350" y2="128" stroke="#047857" strokeWidth="2"/><line x1="250" y1="128" x2="200" y2="41" stroke="#047857" strokeWidth="2"/><path d="M280 128A30 30 0 0 0 235 102" fill="none" stroke="#d97706" strokeWidth="2"/><text x="267" y="112" fontSize="16" fill="#9a3412">θ</text><text x="300" y="121" fontSize="15">r</text><circle cx="250" cy="128" r="3"/><text x="238" y="148" fontSize="13">O</text></svg>;
- if(kind==="ssa")return <svg viewBox="0 0 500 250" role="img" aria-label="Two possible triangles defined by an acute angle and two sides (SSA ambiguous case)" style={{width:"100%",maxWidth:620,display:"block",margin:"12px auto"}}>
-  {[0,1].map((j)=>{const ox=j*245+15;const xA=ox+35,yA=198,xB=ox+200,yB=198;const C=j===0?{x:ox+120,y:70}:{x:ox+60,y:70};return <g key={j}><path d={`M${xA} ${yA}L${xB} ${yB}L${C.x} ${C.y}Z`} fill="#ecfdf5" stroke="#047857" strokeWidth="2"/><path d={`M${xA+27} ${yA}Q${xA+30} ${yA-11} ${xA+24} ${yA-18}`} fill="none" stroke="#d97706" strokeWidth="2"/><text x={xA-11} y={yA+18} fontSize="13">A</text><text x={xB+5} y={yB+12} fontSize="13">B</text><text x={C.x-3} y={C.y-8} fontSize="13">C</text><text x={ox+80} y="224" fontSize="12">Candidate {j+1}</text></g>})}
+ if(kind==="ssa")return <svg viewBox="0 0 540 270" role="img" aria-label="Two possible triangles in the SSA ambiguous case. The angle at A and side AC remain fixed, while the point B can take two different positions on the same ray from A." style={{width:"100%",maxWidth:680,display:"block",margin:"12px auto"}}>
+  {[
+    {label:"Candidate 1", bx:284},
+    {label:"Candidate 2", bx:96}
+  ].map(({label,bx},j)=>{const ox=j*250+10;const xA=ox+40,yA=208,xC=ox+170,yC=98,xB=ox+bx,yB=208;return <g key={label}>
+      <path d={`M${xA} ${yA}L${xB} ${yB}L${xC} ${yC}Z`} fill="#ecfdf5" stroke="#047857" strokeWidth="2.4"/>
+      <path d={`M${xA+30} ${yA}A30 30 0 0 0 ${xA+23} ${yA-20}`} fill="none" stroke="#d97706" strokeWidth="2.4"/>
+      <text x={xA-12} y={yA+20} fontSize="14">A</text>
+      <text x={xB+8} y={yB+14} fontSize="14">B</text>
+      <text x={xC-4} y={yC-10} fontSize="14">C</text>
+      <text x={xA+58} y={yA-58} fontSize="14" fill="#047857">b</text>
+      <text x={(xB+xC)/2 + 8} y={(yB+yC)/2 - 6} fontSize="14" fill="#047857">a</text>
+      <text x={ox+120} y="244" textAnchor="middle" fontSize="13" fill="#334155">{label}</text>
+    </g>})}
+  <text x="18" y="24" fontSize="12" fill="#475569">AC is fixed (side b), and BC = a. The two intersections give two possible positions for B.</text>
  </svg>;
  // Construct a correct triangle from two side lengths 5, 7 and included angle 60°.
  // Let C=(70,195), A=(70+5*35,195), B=(70+7*35*cos60,195-7*35*sin60).
