@@ -5,6 +5,7 @@ import S4Chapter3FormulaDiagram from "./S4Chapter3FormulaDiagram";
 import S4Chapter4FormulaDiagram from "./S4Chapter4FormulaDiagram";
 import S4Chapter6FormulaDiagram from "./S4Chapter6FormulaDiagram";
 import S4Chapter10AnswerGraph from "./S4Chapter10AnswerGraph";
+import S4Chapter11AnswerGraph from "./S4Chapter11AnswerGraph";
 import summaryFaces from "./s2SummaryFaces.json";
 import "./s2SummaryFaces.css";
 import S1FormulaDiagram from "./S1FormulaDiagram";
@@ -310,6 +311,7 @@ export default function FormulaFlashcards({
             <p style={{ color: "#15803d", fontWeight: 800, letterSpacing: 1 }}>ANSWER</p>
             {currentCard.diagram && <GeometryDiagram diagram={currentCard.diagram} />}
             <S4Chapter10AnswerGraph id={currentCard.id} />
+            <S4Chapter11AnswerGraph id={currentCard.id} />
             {currentCard.formula && <MathFormula formula={currentCard.formula} />}
             {summary ? <div className={summaryClass} dangerouslySetInnerHTML={{ __html: summary.back }} /> : currentCard.answer && <h2>{currentCard.answer}</h2>}
             {currentCard.answerReason && <ReasonContent>{currentCard.answerReason}</ReasonContent>}
