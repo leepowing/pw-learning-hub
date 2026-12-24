@@ -6,6 +6,7 @@ import S4Chapter4FormulaDiagram from "./S4Chapter4FormulaDiagram";
 import S4Chapter6FormulaDiagram from "./S4Chapter6FormulaDiagram";
 import S4Chapter10AnswerGraph from "./S4Chapter10AnswerGraph";
 import S4Chapter11AnswerGraph from "./S4Chapter11AnswerGraph";
+import S4Chapter12FormulaDiagram, { isS4Chapter12FormulaCard } from "./S4Chapter12FormulaDiagram";
 import summaryFaces from "./s2SummaryFaces.json";
 import "./s2SummaryFaces.css";
 import S1FormulaDiagram from "./S1FormulaDiagram";
@@ -226,8 +227,8 @@ export default function FormulaFlashcards({
 
   const summary = s3FormulaFaces[currentCard.id] ?? summaryFaces[currentCard.id as keyof typeof summaryFaces];
   const summaryClass = "s2-summary-face s2-summary-" + currentCard.chapter;
-  const useContentSizedFaces = Boolean(summary) || (currentCard.level === "s1" && (currentCard.chapter === 9 || currentCard.chapter === 10)) || currentCard.level === "s2" && (currentCard.chapter === 6 || currentCard.chapter === 7 || currentCard.chapter === 8 || currentCard.chapter === 9 || currentCard.chapter === 10 || currentCard.chapter === 11 || currentCard.chapter === 12 || currentCard.chapter === 13);
-  const hasFrontVisual = Boolean(currentCard.id.startsWith("s4-c6-") || currentCard.id.startsWith("s4-c4-") || currentCard.id.startsWith("s4-c3-") || currentCard.id.startsWith("s4-c2-") || currentCard.id.startsWith("s1-formula-8-") || currentCard.id.startsWith("s1-formula-9-") || currentCard.s2Chapter12Diagram || currentCard.frontDiagram || currentCard.chapter10Diagram || currentCard.chapter12Diagram || currentCard.s2Chapter6Diagram || currentCard.s2Chapter7Diagram || currentCard.s2Chapter8Diagram || currentCard.s2Chapter9Diagram || currentCard.s2Chapter10Diagram || currentCard.s2Chapter11Diagram);
+  const useContentSizedFaces = isS4Chapter12FormulaCard(currentCard.id) || Boolean(summary) || (currentCard.level === "s1" && (currentCard.chapter === 9 || currentCard.chapter === 10)) || currentCard.level === "s2" && (currentCard.chapter === 6 || currentCard.chapter === 7 || currentCard.chapter === 8 || currentCard.chapter === 9 || currentCard.chapter === 10 || currentCard.chapter === 11 || currentCard.chapter === 12 || currentCard.chapter === 13);
+  const hasFrontVisual = Boolean(isS4Chapter12FormulaCard(currentCard.id) || currentCard.id.startsWith("s4-c6-") || currentCard.id.startsWith("s4-c4-") || currentCard.id.startsWith("s4-c3-") || currentCard.id.startsWith("s4-c2-") || currentCard.id.startsWith("s1-formula-8-") || currentCard.id.startsWith("s1-formula-9-") || currentCard.s2Chapter12Diagram || currentCard.frontDiagram || currentCard.chapter10Diagram || currentCard.chapter12Diagram || currentCard.s2Chapter6Diagram || currentCard.s2Chapter7Diagram || currentCard.s2Chapter8Diagram || currentCard.s2Chapter9Diagram || currentCard.s2Chapter10Diagram || currentCard.s2Chapter11Diagram);
   const cardOffset = exitDirection === "left" ? -900 : exitDirection === "right" ? 900 : dragOffset;
 
   return (
@@ -303,6 +304,7 @@ export default function FormulaFlashcards({
             {currentCard.s2Chapter8Diagram && <S2Chapter8FlashcardDiagram kind={currentCard.s2Chapter8Diagram} />}
             {currentCard.s2Chapter7Diagram && <S2Chapter7FlashcardDiagram kind={currentCard.s2Chapter7Diagram} />}
             {summary ? <div className={summaryClass} dangerouslySetInnerHTML={{ __html: summary.front }} /> : <h2 style={{ margin: hasFrontVisual ? "4px 0 10px" : undefined, fontSize: hasFrontVisual ? 28 : 34, lineHeight: 1.3 }}>{currentCard.prompt}</h2>}
+            {isS4Chapter12FormulaCard(currentCard.id) && <S4Chapter12FormulaDiagram id={currentCard.id} />}
             {currentCard.questionFormula && <MathFormula formula={currentCard.questionFormula} />}
             <p style={{ color: "#6b7280" }}>Click the card to reveal the answer.</p>
           </article>
@@ -312,6 +314,7 @@ export default function FormulaFlashcards({
             {currentCard.diagram && <GeometryDiagram diagram={currentCard.diagram} />}
             <S4Chapter10AnswerGraph id={currentCard.id} />
             <S4Chapter11AnswerGraph id={currentCard.id} />
+            {isS4Chapter12FormulaCard(currentCard.id) && <S4Chapter12FormulaDiagram id={currentCard.id} />}
             {currentCard.formula && <MathFormula formula={currentCard.formula} />}
             {summary ? <div className={summaryClass} dangerouslySetInnerHTML={{ __html: summary.back }} /> : currentCard.answer && <h2>{currentCard.answer}</h2>}
             {currentCard.answerReason && <ReasonContent>{currentCard.answerReason}</ReasonContent>}
