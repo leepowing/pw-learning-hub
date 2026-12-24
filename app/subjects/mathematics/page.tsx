@@ -32,8 +32,8 @@ const mathsCourses = [
   {
     level: "S5",
     description: "Hong Kong Secondary 5 Mathematics",
-    route: "",
-    available: false,
+    route: "/maths/s5",
+    available: true,
   },
   {
     level: "S6",
