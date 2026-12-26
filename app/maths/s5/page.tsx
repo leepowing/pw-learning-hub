@@ -4,7 +4,7 @@ export default function S5MathematicsPage() {
   return (
     <UpperSecondaryHomepage
       level="S5"
-      formulaPractice={{ available: false }}
+      formulaPractice={{ available: true, description: "Choose Chapter 13 to practise 1 approved formula card.", href: "/maths/s5/flashcards" }}
       groups={[
         {
           title: "Maths beyond 5A",

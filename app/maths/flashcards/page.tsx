@@ -221,7 +221,7 @@ export default function MathematicsFlashcardsPage({ onlyLevel }: { onlyLevel?: M
             cursor: "pointer",
           }}
         >
-          {onlyLevel ? "← Change S4 chapters" : "← Change levels and chapters"}
+          {onlyLevel ? `← Change ${onlyLevel.toUpperCase()} chapters` : "← Change levels and chapters"}
         </button>
 
         <header style={{ marginBottom: "30px" }}>
@@ -253,7 +253,7 @@ export default function MathematicsFlashcardsPage({ onlyLevel }: { onlyLevel?: M
             }}
           >
             This session contains {sessionCards.length}{" "}
-            cards from your selected {onlyLevel ? "S4 chapters" : "levels and chapters"}.
+            cards from your selected {onlyLevel ? `${onlyLevel.toUpperCase()} chapters` : "levels and chapters"}.
           </p>
         </header>
 
@@ -271,7 +271,7 @@ export default function MathematicsFlashcardsPage({ onlyLevel }: { onlyLevel?: M
       }}
     >
       <Link
-        href={onlyLevel ? "/maths/s4" : "/subjects/mathematics"}
+        href={onlyLevel ? `/maths/${onlyLevel}` : "/subjects/mathematics"}
         style={{
           display: "inline-block",
           marginBottom: "26px",
@@ -281,7 +281,7 @@ export default function MathematicsFlashcardsPage({ onlyLevel }: { onlyLevel?: M
           textDecoration: "none",
         }}
       >
-        {onlyLevel ? "← Back to S4 Mathematics" : "← Back to mathematics courses"}
+        {onlyLevel ? `← Back to ${onlyLevel.toUpperCase()} Mathematics` : "← Back to mathematics courses"}
       </Link>
 
       <header style={{ marginBottom: "32px" }}>
@@ -302,7 +302,7 @@ export default function MathematicsFlashcardsPage({ onlyLevel }: { onlyLevel?: M
             fontSize: "46px",
           }}
         >
-          {onlyLevel ? "Choose S4 chapters" : "Choose levels and chapters"}
+          {onlyLevel ? `Choose ${onlyLevel.toUpperCase()} chapters` : "Choose levels and chapters"}
         </h1>
 
         <p
@@ -314,7 +314,7 @@ export default function MathematicsFlashcardsPage({ onlyLevel }: { onlyLevel?: M
           }}
         >
           {onlyLevel
-            ? "Choose one or more S4 chapters to practise formula flashcards."
+            ? `Choose one or more ${onlyLevel.toUpperCase()} chapters to practise formula flashcards.`
             : "Combine chapters from S1–S6 in one flashcard session."}
         </p>
       </header>
@@ -576,7 +576,7 @@ export default function MathematicsFlashcardsPage({ onlyLevel }: { onlyLevel?: M
                             fontSize: "14px",
                           }}
                         >
-                          {cardCount} flashcards
+                          {cardCount} {cardCount === 1 ? "flashcard" : "flashcards"}
                         </span>
                       </button>
                     );
