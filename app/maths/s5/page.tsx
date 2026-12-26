@@ -14,6 +14,11 @@ export default function S5MathematicsPage() {
               title: "Compound Linear Inequalities in One Unknown",
               href: "/maths/s5/chapter-13",
             },
+            {
+              number: 14,
+              title: "Solving Equations and Inequalities by Graphical Method",
+              href: "/maths/s5/chapter-14",
+            },
           ],
         },
       ]}

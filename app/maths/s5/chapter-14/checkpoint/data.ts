@@ -1,0 +1,35 @@
+import {graphs as G} from "../graphs";
+import {interval as I,whole,type Interval} from "../intervals";
+import type {GraphSpec} from "../Graph";
+export type Truth={id:string;topic:string;statement:string;tex?:string;correct:boolean;reason:string};
+export const truth:Truth[]=[
+{id:"a1",topic:"14.1",statement:"The x-intercepts of a quadratic graph are the roots of its corresponding equation.",correct:true,reason:"At each x-intercept y=0."},
+{id:"a2",topic:"14.1",statement:"An upward parabola with two distinct roots is negative outside the two roots.",correct:false,reason:"It is negative between the roots."},
+{id:"a3",topic:"14.1",statement:"A negative discriminant means the quadratic inequality has no solution, whatever its inequality sign.",correct:false,reason:"For example, x²+1>0 holds for every real x."},
+{id:"a4",topic:"14.1",statement:"The only solution is x=3.",tex:"(x-3)^2\\le0",correct:true,reason:"A square is never negative and is zero only at its repeated root."},
+{id:"a5",topic:"14.1",statement:"Multiplying both sides by −1 leaves the inequality sign unchanged.",correct:false,reason:"Multiplying by a negative number reverses the comparison."},
+{id:"a6",topic:"14.2",statement:"The solutions of f(x)=k are the x-coordinates of intersections with y=k.",correct:true,reason:"At an intersection both functions have the same y-value."},
+{id:"a7",topic:"14.2",statement:"For f(x)<k, choose the portions of the curve above y=k.",correct:false,reason:"Choose the portions below y=k."},
+{id:"a8",topic:"14.2",statement:"If the graph is only supplied over 0≤x≤10, readings alone prove the solution for all real x.",correct:false,reason:"Read only within the supplied domain unless further information is given."},
+{id:"a9",topic:"14.2",statement:"A point where f(x)=k is included in the solution of f(x)≥k.",correct:true,reason:"Equality is allowed."},
+{id:"a10",topic:"14.2",statement:"For a box with base side 8−2x and height x, the physical range is 0<x<4.",correct:true,reason:"Both dimensions must be strictly positive."}];
+type Base={id:string;topic:string;prompt:string;tex?:string;answerTex:string;reason:string;graph?:GraphSpec;solutionGraph?:GraphSpec};
+export type Calc=Base&({kind:"set";expected:Interval[]}|{kind:"number";expected:number}|{kind:"mcq";choices:string[];expected:number}|{kind:"list";expected:number[]});
+export const calc:Calc[]=[
+{id:"b1",topic:"14.1",kind:"set",prompt:"Solve graphically.",tex:"x^2-3x-4\\le0",expected:[I(-1,4,true,true)],answerTex:"-1\\le x\\le4",reason:"Factor (x+1)(x−4). The upward curve is non-positive between and at the roots.",solutionGraph:{...G.distinct,polynomial:[1,-3,-4],label:"y = x² − 3x − 4",x:[-3,6],roots:[-1,4],solution:[I(-1,4,true,true)]}},
+{id:"b2",topic:"14.1",kind:"set",prompt:"Solve.",tex:"-x^2+6x-5>0",expected:[I(1,5)],answerTex:"1<x<5",reason:"Factor −(x−1)(x−5); the downward curve is positive between the roots.",solutionGraph:{...G.down,polynomial:[-1,6,-5],label:"y = −x² + 6x − 5",x:[-1,7],roots:[1,5],solution:[I(1,5)]}},
+{id:"b3",topic:"14.1",kind:"set",prompt:"Solve.",tex:"x^2+2x+2\\ge0",expected:whole,answerTex:"x\\in\\mathbb R",reason:"(x+1)²+1 is positive everywhere.",solutionGraph:{...G.positive,polynomial:[1,2,2],label:"y = x² + 2x + 2",x:[-4,3]}},
+{id:"b4",topic:"14.1",kind:"set",prompt:"Solve.",tex:"(x+3)^2<0",expected:[],answerTex:"\\text{No solution}",reason:"A square cannot be negative.",solutionGraph:{...G.tangent,polynomial:[1,6,9],label:"y = (x + 3)²",x:[-6,1],roots:[-3],solution:[]}},
+{id:"b5",topic:"14.1",kind:"set",prompt:"Solve.",tex:"(2x-3)^2\\le0",expected:[I(1.5,1.5,true,true)],answerTex:"x=\\frac32",reason:"Equality occurs only when 2x−3=0.",solutionGraph:{...G.tangent,polynomial:[4,-12,9],label:"y = (2x − 3)²",x:[-1,4],roots:[1.5],solution:[I(1.5,1.5,true,true)]}},
+{id:"b6",topic:"14.1",kind:"mcq",prompt:"Choose the exact solution.",tex:"x^2-6x+7<0",choices:["x<3-\\sqrt2\\ \\text{or}\\ x>3+\\sqrt2","3-\\sqrt2<x<3+\\sqrt2","3-\\sqrt2\\le x\\le3+\\sqrt2","x\\in\\mathbb R"],expected:1,answerTex:"3-\\sqrt2<x<3+\\sqrt2",reason:"Complete the square: (x−3)²<2. Both endpoints are excluded.",solutionGraph:{...G.surd,polynomial:[1,-6,7],label:"y = x² − 6x + 7",x:[0,6],roots:[3-Math.sqrt(2),3+Math.sqrt(2)],rootLabels:["3−√2","3+√2"],solution:[I(3-Math.sqrt(2),3+Math.sqrt(2))]}},
+{id:"b7",topic:"14.1",kind:"number",prompt:"Find the greatest integer satisfying the inequality.",tex:"2x^2-5x-3<0",expected:2,answerTex:"2",reason:"(2x+1)(x−3)<0 gives −1/2<x<3; the greatest integer is 2."},
+{id:"b8",topic:"14.1",kind:"set",prompt:"HKDSE-style: Find the range of x (m) when a rectangle of sides x and x+2 has area at most 15 m². Width must be positive.",expected:[I(0,3,false,true)],answerTex:"0<x\\le3",reason:"x²+2x−15≤0 gives −5≤x≤3; intersect with x>0."},
+{id:"b9",topic:"14.1",kind:"set",prompt:"Find the range of k such that the graph has no real x-intercepts.",tex:"y=x^2-4x+k",expected:[I(4,null)],answerTex:"k>4",reason:"Discriminant 16−4k<0, so k>4."},
+{id:"b10",topic:"14.2",kind:"list",prompt:"Read all x-values where f(x)=1. Enter comma-separated numbers.",tex:"-3\\le x\\le3",graph:G.cubic,expected:[-2,0,2],answerTex:"x=-2,0,2",reason:"Read the intersections with y=1.",solutionGraph:{...G.cubic,solution:[]}},
+{id:"b11",topic:"14.2",kind:"set",prompt:"Read the solution for f(x)<1 over the displayed domain.",tex:"-3\\le x\\le3",graph:G.cubic,expected:[I(-3,-2,true),I(0,2)],answerTex:"-3\\le x<-2\\ \\text{or}\\ 0<x<2",reason:"Choose the curve below y=1, including the left domain endpoint.",solutionGraph:{...G.cubic,solution:[I(-3,-2,true),I(0,2)]}},
+{id:"b12",topic:"14.2",kind:"set",prompt:"Read the solution to f(x)≥0.5 on the wave graph. Give endpoints to the nearest 5.",tex:"0\\le x\\le360",graph:G.wave,expected:[I(15,75,true,true),I(195,255,true,true)],answerTex:"15\\le x\\le75\\ \\text{or}\\ 195\\le x\\le255",reason:"The curve is on or above y=0.5 in two ranges.",solutionGraph:G.wave},
+{id:"b13",topic:"14.2",kind:"number",prompt:"Use the graph of y=x³ to solve x³=8.",graph:G.cube,expected:2,answerTex:"2",reason:"The curve meets y=8 at x=2.",solutionGraph:{...G.cube,solution:[]}},
+{id:"b14",topic:"14.2",kind:"set",prompt:"For an open box made from a 4 cm square, find the physical domain for x (cm).",tex:"V=x(4-2x)^2",expected:[I(0,2)],answerTex:"0<x<2",reason:"Both x and 4−2x must be positive."},
+{id:"b15",topic:"14.2",kind:"list",prompt:"Read the possible corner sizes x (cm) giving V=4 cm³ in the physical domain 0<x<2. Give 1 d.p.; separate with commas.",graph:G.box,expected:[.4,1],answerTex:"0.4,\\ 1.0",reason:"The third intersection near 2.6 is physically invalid.",solutionGraph:{...G.box,solution:[]}},
+{id:"b16",topic:"14.2",kind:"mcq",prompt:"HKDSE-style Paper 2: The given graph is for 0≤x≤4. Which is the solution of f(x)≤0?",graph:G.domain,choices:["x<0","0<x<2","0\\le x\\le2","x\\ge2"],expected:2,answerTex:"0\\le x\\le2",reason:"Choose the part on or below the axis, including both intersections.",solutionGraph:{...G.domain,solution:[I(0,2,true,true)]}}
+];
