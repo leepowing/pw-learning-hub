@@ -8,6 +8,7 @@ import S4Chapter10AnswerGraph from "./S4Chapter10AnswerGraph";
 import S4Chapter11AnswerGraph from "./S4Chapter11AnswerGraph";
 import S4Chapter12FormulaDiagram, { isS4Chapter12FormulaCard } from "./S4Chapter12FormulaDiagram";
 import S5Chapter13FormulaDiagram, { isS5Chapter13FormulaCard } from "./S5Chapter13FormulaDiagram";
+import S5Chapter14FormulaFace, { isS5Chapter14FormulaCard } from "./S5Chapter14FormulaFace";
 import summaryFaces from "./s2SummaryFaces.json";
 import "./s2SummaryFaces.css";
 import S1FormulaDiagram from "./S1FormulaDiagram";
@@ -228,8 +229,8 @@ export default function FormulaFlashcards({
 
   const summary = s3FormulaFaces[currentCard.id] ?? summaryFaces[currentCard.id as keyof typeof summaryFaces];
   const summaryClass = "s2-summary-face s2-summary-" + currentCard.chapter;
-  const useContentSizedFaces = isS5Chapter13FormulaCard(currentCard.id) || isS4Chapter12FormulaCard(currentCard.id) || Boolean(summary) || (currentCard.level === "s1" && (currentCard.chapter === 9 || currentCard.chapter === 10)) || currentCard.level === "s2" && (currentCard.chapter === 6 || currentCard.chapter === 7 || currentCard.chapter === 8 || currentCard.chapter === 9 || currentCard.chapter === 10 || currentCard.chapter === 11 || currentCard.chapter === 12 || currentCard.chapter === 13);
-  const hasFrontVisual = Boolean(isS5Chapter13FormulaCard(currentCard.id) || isS4Chapter12FormulaCard(currentCard.id) || currentCard.id.startsWith("s4-c6-") || currentCard.id.startsWith("s4-c4-") || currentCard.id.startsWith("s4-c3-") || currentCard.id.startsWith("s4-c2-") || currentCard.id.startsWith("s1-formula-8-") || currentCard.id.startsWith("s1-formula-9-") || currentCard.s2Chapter12Diagram || currentCard.frontDiagram || currentCard.chapter10Diagram || currentCard.chapter12Diagram || currentCard.s2Chapter6Diagram || currentCard.s2Chapter7Diagram || currentCard.s2Chapter8Diagram || currentCard.s2Chapter9Diagram || currentCard.s2Chapter10Diagram || currentCard.s2Chapter11Diagram);
+  const useContentSizedFaces = isS5Chapter14FormulaCard(currentCard.id) || isS5Chapter13FormulaCard(currentCard.id) || isS4Chapter12FormulaCard(currentCard.id) || Boolean(summary) || (currentCard.level === "s1" && (currentCard.chapter === 9 || currentCard.chapter === 10)) || currentCard.level === "s2" && (currentCard.chapter === 6 || currentCard.chapter === 7 || currentCard.chapter === 8 || currentCard.chapter === 9 || currentCard.chapter === 10 || currentCard.chapter === 11 || currentCard.chapter === 12 || currentCard.chapter === 13);
+  const hasFrontVisual = Boolean(isS5Chapter14FormulaCard(currentCard.id) || isS5Chapter13FormulaCard(currentCard.id) || isS4Chapter12FormulaCard(currentCard.id) || currentCard.id.startsWith("s4-c6-") || currentCard.id.startsWith("s4-c4-") || currentCard.id.startsWith("s4-c3-") || currentCard.id.startsWith("s4-c2-") || currentCard.id.startsWith("s1-formula-8-") || currentCard.id.startsWith("s1-formula-9-") || currentCard.s2Chapter12Diagram || currentCard.frontDiagram || currentCard.chapter10Diagram || currentCard.chapter12Diagram || currentCard.s2Chapter6Diagram || currentCard.s2Chapter7Diagram || currentCard.s2Chapter8Diagram || currentCard.s2Chapter9Diagram || currentCard.s2Chapter10Diagram || currentCard.s2Chapter11Diagram);
   const cardOffset = exitDirection === "left" ? -900 : exitDirection === "right" ? 900 : dragOffset;
 
   return (
@@ -304,9 +305,10 @@ export default function FormulaFlashcards({
             {currentCard.s2Chapter9Diagram && <S2Chapter9FlashcardDiagram kind={currentCard.s2Chapter9Diagram} />}
             {currentCard.s2Chapter8Diagram && <S2Chapter8FlashcardDiagram kind={currentCard.s2Chapter8Diagram} />}
             {currentCard.s2Chapter7Diagram && <S2Chapter7FlashcardDiagram kind={currentCard.s2Chapter7Diagram} />}
-            {summary ? <div className={summaryClass} dangerouslySetInnerHTML={{ __html: summary.front }} /> : <h2 style={{ margin: hasFrontVisual ? "4px 0 10px" : undefined, fontSize: hasFrontVisual ? 28 : 34, lineHeight: 1.3 }}>{currentCard.prompt}</h2>}
+            {summary ? <div className={summaryClass} dangerouslySetInnerHTML={{ __html: summary.front }} /> : (!isS5Chapter14FormulaCard(currentCard.id) && <h2 style={{ margin: hasFrontVisual ? "4px 0 10px" : undefined, fontSize: hasFrontVisual ? 28 : 34, lineHeight: 1.3 }}>{currentCard.prompt}</h2>)}
             {isS4Chapter12FormulaCard(currentCard.id) && <S4Chapter12FormulaDiagram id={currentCard.id} />}
             {isS5Chapter13FormulaCard(currentCard.id) && <S5Chapter13FormulaDiagram id={currentCard.id} />}
+            {isS5Chapter14FormulaCard(currentCard.id) && <S5Chapter14FormulaFace id={currentCard.id} face="front" />}
             {currentCard.questionFormula && <MathFormula formula={currentCard.questionFormula} />}
             <p style={{ color: "#6b7280" }}>Click the card to reveal the answer.</p>
           </article>
@@ -318,7 +320,8 @@ export default function FormulaFlashcards({
             <S4Chapter11AnswerGraph id={currentCard.id} />
             {isS4Chapter12FormulaCard(currentCard.id) && <S4Chapter12FormulaDiagram id={currentCard.id} />}
             {isS5Chapter13FormulaCard(currentCard.id) && <S5Chapter13FormulaDiagram id={currentCard.id} />}
-            {currentCard.formula && <MathFormula formula={currentCard.formula} />}
+            {isS5Chapter14FormulaCard(currentCard.id) && <S5Chapter14FormulaFace id={currentCard.id} face="back" />}
+            {!isS5Chapter14FormulaCard(currentCard.id) && currentCard.formula && <MathFormula formula={currentCard.formula} />}
             {summary ? <div className={summaryClass} dangerouslySetInnerHTML={{ __html: summary.back }} /> : currentCard.answer && <h2>{currentCard.answer}</h2>}
             {currentCard.answerReason && <ReasonContent>{currentCard.answerReason}</ReasonContent>}
             {currentCard.explanation && <p style={{ margin: "18px auto 0", maxWidth: 680, color: "#4b5563", fontSize: 17, lineHeight: 1.6 }}><ReasonContent>{currentCard.explanation}</ReasonContent></p>}
