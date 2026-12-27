@@ -1,6 +1,7 @@
+export type SolutionStep={text:string;tex:string};
 export type Topic={title:string;text:string;tex:string;graph:string|null;table:string[][]|null};
-export type Example={title:string;prompt:string;tex:string;steps:{text:string;tex:string}[];answer:string;graph:string|null};
-export type Lesson={number:string;slug:string;title:string;intro:string;topics:Topic[];examples:Example[];mistakes:string[];practice:{prompt:string;tex:string;work:string;answer:string}[];summary:string[]};
+export type Example={title:string;prompt:string;tex:string;steps:SolutionStep[];answer:string;graph:string|null};
+export type Lesson={number:string;slug:string;title:string;intro:string;topics:Topic[];examples:Example[];mistakes:string[];practice:{prompt:string;tex:string;work:string;answer:string;steps?:SolutionStep[]}[];summary:string[]};
 export const lessons:Lesson[]=[
   {
     "number": "15.1",
@@ -122,16 +123,32 @@ export const lessons:Lesson[]=[
         "tex": "A\\propto s^2",
         "steps": [
           {
-            "text": "Write the new side length.",
-            "tex": "s_2=1.2s_1"
+            "text": "Since the variation is direct, write the equation, where k is a non-zero constant.",
+            "tex": "A=ks^2"
           },
           {
-            "text": "Compare the areas.",
-            "tex": "\\frac{A_2}{A_1}=\\left(\\frac{s_2}{s_1}\\right)^2=1.44"
+            "text": "Let A₁ and s₁ be the original values of A and s respectively.",
+            "tex": "A_1=ks_1^2"
           },
           {
-            "text": "Convert the multiplier to percentage change.",
-            "tex": "(1.44-1)\\times100\\%=44\\%"
+            "text": "Let A₂ and s₂ be the new values of A and s respectively.",
+            "tex": "A_2=ks_2^2"
+          },
+          {
+            "text": "Express the new input in terms of the original input.",
+            "tex": "s_2=s_1(1+20\\%)=1.2s_1"
+          },
+          {
+            "text": "Substitute and express the new output in terms of the original output.",
+            "tex": "\\begin{aligned}A_2&=k(1.2s_1)^2\\\\&=1.2^2ks_1^2\\\\&=1.44A_1\\end{aligned}"
+          },
+          {
+            "text": "Calculate the percentage change using the original output as the denominator.",
+            "tex": "\\begin{aligned}\\text{Percentage change in }A&=\\frac{A_2-A_1}{A_1}\\times100\\%\\\\&=\\frac{1.44A_1-A_1}{A_1}\\times100\\%\\\\&=0.44\\times100\\%\\\\&=44\\%\\end{aligned}"
+          },
+          {
+            "text": "Therefore, the area increases by 44%.",
+            "tex": ""
           }
         ],
         "answer": "44\\%\\text{ increase}",
@@ -141,7 +158,8 @@ export const lessons:Lesson[]=[
     "mistakes": [
       "An increasing straight line that misses the origin is not direct variation as x.",
       "A constant ratio, not a constant difference, is the test.",
-      "When solving x² = a, consider both roots unless the context restricts x."
+      "When solving x² = a, consider both roots unless the context restricts x.",
+      "For percentage-change questions, define original and new values, substitute into the variation equation, then calculate (new − original) ÷ original × 100%. Do not skip straight to the multiplier shortcut."
     ],
     "practice": [
       {
@@ -159,8 +177,38 @@ export const lessons:Lesson[]=[
       {
         "prompt": "Find the percentage change if x decreases by 10%.",
         "tex": "y\\propto x^3",
-        "work": "The multiplier is 0.9³ = 0.729.",
-        "answer": "27.1\\%\\text{ decrease}"
+        "work": "Use the original and new values to calculate the percentage change.",
+        "answer": "27.1\\%\\text{ decrease}",
+        "steps": [
+          {
+            "text": "Since the variation is direct, write the equation, where k is a non-zero constant.",
+            "tex": "y=kx^3"
+          },
+          {
+            "text": "Let y₁ and x₁ be the original values of y and x respectively.",
+            "tex": "y_1=kx_1^3"
+          },
+          {
+            "text": "Let y₂ and x₂ be the new values of y and x respectively.",
+            "tex": "y_2=kx_2^3"
+          },
+          {
+            "text": "Express the new input in terms of the original input.",
+            "tex": "x_2=x_1(1-10\\%)=0.9x_1"
+          },
+          {
+            "text": "Substitute and express the new output in terms of the original output.",
+            "tex": "\\begin{aligned}y_2&=k(0.9x_1)^3\\\\&=0.9^3kx_1^3\\\\&=0.729y_1\\end{aligned}"
+          },
+          {
+            "text": "Calculate the percentage change using the original output as the denominator.",
+            "tex": "\\begin{aligned}\\text{Percentage change in }y&=\\frac{y_2-y_1}{y_1}\\times100\\%\\\\&=\\frac{0.729y_1-y_1}{y_1}\\times100\\%\\\\&=-0.271\\times100\\%\\\\&=-27.1\\%\\end{aligned}"
+          },
+          {
+            "text": "Therefore, y decreases by 27.1%.",
+            "tex": ""
+          }
+        ]
       }
     ],
     "summary": [
@@ -270,16 +318,32 @@ export const lessons:Lesson[]=[
         "tex": "y\\propto\\frac1{\\sqrt{x}}",
         "steps": [
           {
-            "text": "Write the input multiplier.",
-            "tex": "x_2=1.21x_1"
+            "text": "Write the variation equation, where k is a non-zero constant.",
+            "tex": "y=\\frac{k}{\\sqrt{x}}"
           },
           {
-            "text": "Compare the outputs.",
-            "tex": "\\frac{y_2}{y_1}=\\frac1{\\sqrt{1.21}}=\\frac{10}{11}"
+            "text": "Let y₁ and x₁ be the original values of y and x respectively.",
+            "tex": "y_1=\\frac{k}{\\sqrt{x_1}}"
           },
           {
-            "text": "Convert to a percentage.",
-            "tex": "\\left(\\frac{10}{11}-1\\right)\\times100\\%\\approx-9.09\\%"
+            "text": "Let y₂ and x₂ be the new values of y and x respectively.",
+            "tex": "y_2=\\frac{k}{\\sqrt{x_2}}"
+          },
+          {
+            "text": "Express the new input in terms of the original input.",
+            "tex": "x_2=x_1(1+21\\%)=1.21x_1"
+          },
+          {
+            "text": "Substitute and express the new output in terms of the original output.",
+            "tex": "\\begin{aligned}y_2&=\\frac{k}{\\sqrt{1.21x_1}}\\\\&=\\frac{1}{1.1}\\cdot\\frac{k}{\\sqrt{x_1}}\\\\&=\\frac{10}{11}y_1\\end{aligned}"
+          },
+          {
+            "text": "Calculate the percentage change using the original output as the denominator.",
+            "tex": "\\begin{aligned}\\text{Percentage change in }y&=\\frac{y_2-y_1}{y_1}\\times100\\%\\\\&=\\frac{\\frac{10}{11}y_1-y_1}{y_1}\\times100\\%\\\\&=-\\frac1{11}\\times100\\%\\\\&\\approx-9.09\\%\\quad(3\\text{ s.f.})\\end{aligned}"
+          },
+          {
+            "text": "Therefore, y decreases by 9.09% (3 significant figures).",
+            "tex": ""
           }
         ],
         "answer": "9.09\\%\\text{ decrease}",
@@ -289,7 +353,8 @@ export const lessons:Lesson[]=[
     "mistakes": [
       "A decreasing quantity alone does not prove inverse variation.",
       "Use xy = k, not y/x = k.",
-      "The graph against 1/x excludes the origin; never divide by zero."
+      "The graph against 1/x excludes the origin; never divide by zero.",
+      "For percentage-change questions, define original and new values, substitute into the variation equation, then calculate (new − original) ÷ original × 100%. Do not skip straight to the multiplier shortcut."
     ],
     "practice": [
       {
@@ -307,14 +372,45 @@ export const lessons:Lesson[]=[
       {
         "prompt": "Find the percentage change when x increases by 25%.",
         "tex": "y\\propto\\frac1{x^2}",
-        "work": "The multiplier is 1/1.25² = 0.64.",
-        "answer": "36\\%\\text{ decrease}"
+        "work": "Use the original and new values to calculate the percentage change.",
+        "answer": "36\\%\\text{ decrease}",
+        "steps": [
+          {
+            "text": "Write the variation equation, where k is a non-zero constant.",
+            "tex": "y=\\frac{k}{x^2}"
+          },
+          {
+            "text": "Let y₁ and x₁ be the original values of y and x respectively.",
+            "tex": "y_1=\\frac{k}{x_1^2}"
+          },
+          {
+            "text": "Let y₂ and x₂ be the new values of y and x respectively.",
+            "tex": "y_2=\\frac{k}{x_2^2}"
+          },
+          {
+            "text": "Express the new input in terms of the original input.",
+            "tex": "x_2=x_1(1+25\\%)=1.25x_1"
+          },
+          {
+            "text": "Substitute and express the new output in terms of the original output.",
+            "tex": "\\begin{aligned}y_2&=\\frac{k}{(1.25x_1)^2}\\\\&=\\frac{1}{1.25^2}\\cdot\\frac{k}{x_1^2}\\\\&=0.64y_1\\end{aligned}"
+          },
+          {
+            "text": "Calculate the percentage change using the original output as the denominator.",
+            "tex": "\\begin{aligned}\\text{Percentage change in }y&=\\frac{y_2-y_1}{y_1}\\times100\\%\\\\&=\\frac{0.64y_1-y_1}{y_1}\\times100\\%\\\\&=-0.36\\times100\\%\\\\&=-36\\%\\end{aligned}"
+          },
+          {
+            "text": "Therefore, y decreases by 36%.",
+            "tex": ""
+          }
+        ]
       }
     ],
     "summary": [
       "y=\\frac{k}{x},\\quad xy=k\\ne0",
       "y=\\frac{k}{x^n},\\quad y_1x_1^n=y_2x_2^n",
-      "\\frac{y_2}{y_1}=\\frac1{m^n}\\quad (x_2=mx_1,\\ m>0)"
+      "\\frac{y_2}{y_1}=\\frac1{m^n}\\quad (x_2=mx_1,\\ m>0)",
+      "\\text{Percentage change}=\\frac{y_2-y_1}{y_1}\\times100\\%"
     ]
   },
   {
@@ -394,12 +490,32 @@ export const lessons:Lesson[]=[
         "tex": "z\\propto\\frac{x^2}{y}",
         "steps": [
           {
-            "text": "Compare the two quantities.",
-            "tex": "\\frac{z_2}{z_1}=\\frac{2^2}{3}=\\frac43"
+            "text": "Since z varies directly as x² and inversely as y, write the equation, where k is a non-zero constant.",
+            "tex": "z=\\frac{kx^2}{y}"
           },
           {
-            "text": "Subtract one and convert to a percentage.",
-            "tex": "\\left(\\frac43-1\\right)\\times100\\%\\approx33.3\\%"
+            "text": "Let z₁, x₁ and y₁ be the original values of z, x and y respectively.",
+            "tex": "z_1=\\frac{kx_1^2}{y_1}"
+          },
+          {
+            "text": "Let z₂, x₂ and y₂ be the new values of z, x and y respectively.",
+            "tex": "z_2=\\frac{kx_2^2}{y_2}"
+          },
+          {
+            "text": "Express each new input in terms of its original value.",
+            "tex": "x_2=2x_1,\\qquad y_2=3y_1"
+          },
+          {
+            "text": "Substitute and express the new value of z in terms of its original value.",
+            "tex": "\\begin{aligned}z_2&=\\frac{k(2x_1)^2}{3y_1}\\\\&=\\frac43\\cdot\\frac{kx_1^2}{y_1}\\\\&=\\frac43z_1\\end{aligned}"
+          },
+          {
+            "text": "Calculate the percentage change using the original value of z as the denominator.",
+            "tex": "\\begin{aligned}\\text{Percentage change in }z&=\\frac{z_2-z_1}{z_1}\\times100\\%\\\\&=\\frac{\\frac43z_1-z_1}{z_1}\\times100\\%\\\\&=\\frac13\\times100\\%\\\\&\\approx33.3\\%\\quad(3\\text{ s.f.})\\end{aligned}"
+          },
+          {
+            "text": "Therefore, z increases by 33.3% (3 significant figures).",
+            "tex": ""
           }
         ],
         "answer": "33.3\\%\\text{ increase}",
@@ -426,7 +542,8 @@ export const lessons:Lesson[]=[
     "mistakes": [
       "Joint variation uses multiplication, not addition.",
       "Do not use different constants for each factor in a single joint product.",
-      "Apply powers to the multipliers, not to their percentage changes."
+      "Apply powers to the multipliers, not to their percentage changes.",
+      "For percentage-change questions, define original and new values, substitute into the variation equation, then calculate (new − original) ÷ original × 100%. Do not skip straight to the multiplier shortcut."
     ],
     "practice": [
       {
@@ -451,7 +568,8 @@ export const lessons:Lesson[]=[
     "summary": [
       "z=kxy,\\quad k=\\frac{z}{xy}\\ (xy\\ne0)",
       "z=\\frac{kx^m}{y^n}",
-      "\\frac{z_2}{z_1}=\\frac{(x_2/x_1)^m}{(y_2/y_1)^n}"
+      "\\frac{z_2}{z_1}=\\frac{(x_2/x_1)^m}{(y_2/y_1)^n}",
+      "\\text{Percentage change}=\\frac{z_2-z_1}{z_1}\\times100\\%"
     ]
   },
   {
