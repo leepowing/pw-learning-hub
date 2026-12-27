@@ -19,6 +19,11 @@ export default function S5MathematicsPage() {
               title: "Solving Equations and Inequalities by Graphical Method",
               href: "/maths/s5/chapter-14",
             },
+            {
+              number: 15,
+              title: "Variations",
+              href: "/maths/s5/chapter-15",
+            },
           ],
         },
       ]}
